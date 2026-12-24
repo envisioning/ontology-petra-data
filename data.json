@@ -77,7 +77,7 @@
     "language": "en",
     "updated_at": "2026-12-22T12:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><g transform=\"rotate(0 6 6)\"><path data-seed=\"2 2\" d=\"M0 0H6.5V4L3.5 8V12H0Z\"/></g><g transform=\"rotate(180 6 6)\"><path data-seed=\"2 2\" d=\"M0 0H6.5V4L3.5 8V12H0Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M1 1H7v1H1ZM8 1H11v1H8Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M1 2H7v1H1ZM8 2H11v1H8Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 3H7v1H1ZM8 3H11v1H8Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 4H6v1H1ZM8 4H11v1H8Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M1 5H6v1H1ZM7 5H11v1H7Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M1 6H5v1H1ZM6 6H11v1H6Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M1 7H4v1H1ZM6 7H11v1H6Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M1 8H4v1H1ZM5 8H11v1H5Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M1 9H4v1H1ZM5 9H11v1H5Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M1 10H4v1H1ZM5 10H11v1H5Z\"/></g></svg>",
   "company_map": {
     "nodes": [
       {
@@ -7080,15 +7080,6 @@
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
-      "explainer_text": {
-        "headline": "AR anchors a proposed building to its real site, so people can walk around it at full scale.",
-        "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
-      },
-      "description": [
-        "Augmented reality urban planning transforms city development by enabling full-scale visualization of proposed buildings and infrastructure directly within their real-world locations. This approach uses smartphones, tablets, or AR headsets to overlay 3D models onto live camera feeds, anchored by precise geospatial data. By allowing users to walk around and interact with virtual structures, AR provides an intuitive grasp of scale, massing, and contextual impact that traditional blueprints or renderings cannot match.",
-        "The core benefit lies in bridging the disconnect between planning and lived experience. AR urban planning enhances public consultation by making development proposals tangible, facilitating clearer communication and reducing misunderstandings. For planners and developers, it aids in early identification of design conflicts, potentially reducing costly revisions. Early pilot programs in municipalities have shown improved public engagement and stakeholder satisfaction, particularly for complex infrastructure projects.",
-        "As AR hardware becomes more accessible and network speeds increase, this technology is poised for wider adoption. Its integration with digital twins and participatory design platforms suggests a future of more collaborative and spatially informed urban development, where community input is more effectively integrated into the planning process."
-      ],
       "history": [
         {
           "level": 3,
@@ -7603,93 +7594,6 @@
         }
       ]
     },
-    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
-      "level": 7,
-      "explainer": "accessible-tourism-assistants",
-      "explainer_text": {
-        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
-        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
-      },
-      "description": [
-        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
-        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
-        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2025-09",
-          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.arxiv.org/abs/2509.07220",
-            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2025-11-25",
-          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
-            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-02-18",
-          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
-            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
-          "verdict": null,
-          "about": {
-            "title": "AI-Empowered People",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
-        }
-      ]
-    },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
       "level": 7,
       "explainer": "cultural-heritage-preservation",
@@ -7862,6 +7766,93 @@
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
           }
+        }
+      ]
+    },
+    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+      "level": 7,
+      "explainer": "accessible-tourism-assistants",
+      "explainer_text": {
+        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
+        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+      },
+      "description": [
+        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
+        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
+        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2010-12",
+          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
+          "confidence": "low",
+          "source": {
+            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
+            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2011-03",
+          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
+            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10",
+          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
+            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-09",
+          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.arxiv.org/abs/2509.07220",
+            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2025-11-25",
+          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
+            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02-18",
+          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
+            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
+          "verdict": null,
+          "about": {
+            "title": "AI-Empowered People",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
         }
       ]
     }
