@@ -1,7 +1,7 @@
 {
   "slug": "petra",
   "repo_dir": "",
-  "registry_count": 1599,
+  "registry_count": 1563,
   "org": {
     "id": "org:petra",
     "name": "Petra Region",
@@ -77,7 +77,7 @@
     "language": "en",
     "updated_at": "2026-12-22T12:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M1 1H7v1H1ZM8 1H11v1H8Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M1 2H7v1H1ZM8 2H11v1H8Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 3H7v1H1ZM8 3H11v1H8Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 4H6v1H1ZM8 4H11v1H8Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M1 5H6v1H1ZM7 5H11v1H7Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M1 6H5v1H1ZM6 6H11v1H6Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M1 7H4v1H1ZM6 7H11v1H6Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M1 8H4v1H1ZM5 8H11v1H5Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M1 9H4v1H1ZM5 9H11v1H5Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M1 10H4v1H1ZM5 10H11v1H5Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:0ms\" d=\"M0 0H6.5V4L3.5 8V12H0Z\"/></g><g transform=\"rotate(180 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:85ms\" d=\"M0 0H6.5V4L3.5 8V12H0Z\"/></g></svg>",
   "company_map": {
     "nodes": [
       {
@@ -4093,6 +4093,7 @@
       }
     ]
   },
+  "doc_links": [],
   "starlings_live": null,
   "watchlists": [
     {
@@ -5876,14 +5877,14 @@
       ],
       "last_scanned_at": null,
       "canonical_title": "AI-Based Water Infrastructure Leak Detection",
-      "canonical_summary": "Israeli water-tech companies deploy acoustic sensors, AI analytics, and satellite imagery to detect leaks in municipal water networks, reducing global non-revenue water losses of 30%+.",
+      "canonical_summary": "AI, acoustic sensors, and satellite data detect water leaks, cutting global non-revenue water losses",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145",
           "title": "Large-Scale Seawater Reverse Osmosis Desalination",
-          "summary": "Israel produces 80%+ of its drinking water from desalination, operating five mega-plants including Sorek, one of the world's largest and most efficient SWRO facilities",
+          "summary": "Israel relies on six large SWRO plants for over 80% of its drinking water",
           "score": 0.67009
         }
       ]
@@ -5903,14 +5904,14 @@
       ],
       "last_scanned_at": null,
       "canonical_title": "Cultural Heritage Preservation",
-      "canonical_summary": "Digital replicas of endangered sites, artifacts, and cultural practices using 3D scanning and spatial data",
+      "canonical_summary": "Digital twins of heritage sites using 3D scanning and spatial computing",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810",
           "title": "Spatial Journalism",
-          "summary": "Immersive news experiences using volumetric video and spatial audio to place viewers inside events",
+          "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
         }
       ]
@@ -5930,26 +5931,26 @@
       ],
       "last_scanned_at": null,
       "canonical_title": "Digital Destination Twins",
-      "canonical_summary": "Virtual replicas of destinations that simulate tourist flows and optimize visitor management",
+      "canonical_summary": "Virtual destination replicas simulating tourist flows for optimized visitor management",
       "collection_label": "software",
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:virtual-telepresence-tourism-355f3a70-e684-4823-9326-74364c4778d6",
           "title": "Virtual & Telepresence Tourism",
-          "summary": "Immersive remote visits to destinations via VR, 360° video, and telepresence robots",
+          "summary": "Immersive remote travel via VR, 360° video, and telepresence robots",
           "score": 0.759348
         },
         {
           "tech_id": "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
           "title": "Tourism Risk Intelligence Platforms",
-          "summary": "Geospatial analytics aggregating health, climate, and geopolitical data to assess travel risks",
+          "summary": "Geospatial analytics aggregate health, climate, and geopolitical data for travel risk assessment",
           "score": 0.718673
         },
         {
           "tech_id": "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f",
           "title": "Accessible Tourism Assistants",
-          "summary": "AI tools that personalize travel planning and navigation for travelers with disabilities",
+          "summary": "AI assistants personalizing travel for disabled individuals with detailed accessibility data",
           "score": 0.739693
         }
       ]
@@ -5969,26 +5970,26 @@
       ],
       "last_scanned_at": null,
       "canonical_title": "Participatory Planning Platforms",
-      "canonical_summary": "Digital tools enabling residents to contribute to urban planning and development decisions",
+      "canonical_summary": "Digital tools for residents to shape urban planning and development decisions",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb",
           "title": "AR Urban Planning",
-          "summary": "Visualizing proposed buildings and infrastructure at full scale in their real-world locations",
+          "summary": "AR urban planning visualizes proposed buildings at full scale in real-world locations",
           "score": 0.767465
         },
         {
           "tech_id": "tech:generative-urban-design-6f1c245c-ee1c-4e72-912c-3d534f1a9b43",
           "title": "Generative Urban Design",
-          "summary": "AI-driven tools that generate and optimize neighborhood layouts from planning constraints",
+          "summary": "AI tools generating neighborhood layouts from planning constraints",
           "score": 0.747265
         },
         {
           "tech_id": "tech:resident-community-engagement-platforms-8f8c328f-6682-4fa7-8102-cc0f718196f2",
           "title": "Resident Community Engagement Platforms",
-          "summary": "Digital hubs connecting residents through events, groups, and social features in multifamily housing",
+          "summary": "Digital hubs for resident connection, events, and social features in multifamily housing",
           "score": 0.71449
         }
       ]
@@ -6589,7 +6590,7 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-22T12:42:33.253Z",
+  "built_at": "2026-12-24T16:47:30.570Z",
   "implications": [
     {
       "id": "imp-20261123-petra-authority-signs-preliminary-agreement-with",
@@ -6874,7 +6875,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:petra",
-    "checked_at": "2026-12-22T12:42:33.246Z",
+    "checked_at": "2026-12-24T16:47:30.559Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -7556,163 +7557,6 @@
         }
       ]
     },
-    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
-      "level": 7,
-      "explainer": "digital-destination-twins",
-      "explainer_text": {
-        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
-        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
-      },
-      "description": [
-        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
-        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
-        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2021",
-          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/html/2502.00002v1",
-            "title": "Digital twins in tourism: a systematic literature review"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-03-07",
-          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
-            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
-    "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
-      "level": 7,
-      "explainer": "cultural-heritage-preservation",
-      "explainer_text": {
-        "headline": "3D scanning copies a heritage site point by point, keeping its shape and scale.",
-        "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
-      },
-      "description": [
-        "Spatial computing addresses the accelerating loss of cultural heritage by creating detailed digital replicas of sites, artifacts, and practices. High-resolution 3D scanning, photogrammetry, LiDAR, and volumetric capture generate immersive models that preserve precise spatial relationships, textures, and scale. Advanced techniques like spectral imaging capture invisible details, while temporal capture documents changes over time, offering a robust response to physical and intangible heritage crises.",
-        "The urgency for these methods is driven by climate change, extreme weather, armed conflicts, and urban development, all threatening irreplaceable cultural assets. Spatial preservation provides permanent records that survive destruction, enable remote access to inaccessible sites, and serve as educational resources. Museums and institutions increasingly adopt these digital archives as a vital complement to physical conservation, acting as insurance against catastrophic loss and democratizing access to global heritage.",
-        "Current deployments showcase the technology's impact across diverse contexts, from Arctic communities documenting permafrost-threatened territories to archaeological teams in conflict zones. Museums offer virtual reality tours of fragile sites, and educational institutions use these resources for experiential learning. These spatial archives are crucial for cultural continuity, ensuring future generations can connect with humanity's diverse heritage."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1858",
-          "event": "While surveying the Wetzlar cathedral façade, Meydenbauer nearly fell, and so conceived replacing direct measurement of heritage buildings with measurement from photographs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1860",
-          "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1867",
-          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1883",
-          "event": "Meydenbauer's photogrammetric survey of the Elisabethkirche in Marburg, ordered by the Prussian Ministry of Public Works, checked against conventional measurement.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2000",
-          "event": "Stanford's Digital Michelangelo Project reported a hardware and software system that digitized Michelangelo's statues, building interiors and the Forma Urbis Romae fragments in the field.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://graphics.stanford.edu/papers/dmich-sig00/",
-            "title": "The Digital Michelangelo Project: 3D Scanning of Large Statues (SIGGRAPH 2000)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-07",
-          "event": "Historic Scotland and Glasgow School of Art launched the Scottish Ten, laser-scanning five Scottish and five overseas World Heritage Sites. CyArk hosts the models.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Scottish_Ten",
-            "title": "Scottish Ten"
-          }
-        }
-      ]
-    },
-    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
-      "level": 8,
-      "explainer": "tourism-risk-intelligence-platforms",
-      "explainer_text": {
-        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
-        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
-      },
-      "description": [
-        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
-        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
-        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-07-19",
-          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6842737B1/en",
-            "title": "US6842737B1 - Travel information method and associated system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-03-13",
-          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
-            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
-          }
-        }
-      ]
-    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -7862,6 +7706,163 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
+    "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
+      "level": 7,
+      "explainer": "cultural-heritage-preservation",
+      "explainer_text": {
+        "headline": "3D scanning copies a heritage site point by point, keeping its shape and scale.",
+        "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
+      },
+      "description": [
+        "Spatial computing addresses the accelerating loss of cultural heritage by creating detailed digital replicas of sites, artifacts, and practices. High-resolution 3D scanning, photogrammetry, LiDAR, and volumetric capture generate immersive models that preserve precise spatial relationships, textures, and scale. Advanced techniques like spectral imaging capture invisible details, while temporal capture documents changes over time, offering a robust response to physical and intangible heritage crises.",
+        "The urgency for these methods is driven by climate change, extreme weather, armed conflicts, and urban development, all threatening irreplaceable cultural assets. Spatial preservation provides permanent records that survive destruction, enable remote access to inaccessible sites, and serve as educational resources. Museums and institutions increasingly adopt these digital archives as a vital complement to physical conservation, acting as insurance against catastrophic loss and democratizing access to global heritage.",
+        "Current deployments showcase the technology's impact across diverse contexts, from Arctic communities documenting permafrost-threatened territories to archaeological teams in conflict zones. Museums offer virtual reality tours of fragile sites, and educational institutions use these resources for experiential learning. These spatial archives are crucial for cultural continuity, ensuring future generations can connect with humanity's diverse heritage."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1858",
+          "event": "While surveying the Wetzlar cathedral façade, Meydenbauer nearly fell, and so conceived replacing direct measurement of heritage buildings with measurement from photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
+            "title": "Messbildverfahren (Meydenbauer)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1860",
+          "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
+            "title": "Messbildverfahren (Meydenbauer)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1867",
+          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
+            "title": "Messbildverfahren (Meydenbauer)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1883",
+          "event": "Meydenbauer's photogrammetric survey of the Elisabethkirche in Marburg, ordered by the Prussian Ministry of Public Works, checked against conventional measurement.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
+            "title": "Messbildverfahren (Meydenbauer)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2000",
+          "event": "Stanford's Digital Michelangelo Project reported a hardware and software system that digitized Michelangelo's statues, building interiors and the Forma Urbis Romae fragments in the field.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://graphics.stanford.edu/papers/dmich-sig00/",
+            "title": "The Digital Michelangelo Project: 3D Scanning of Large Statues (SIGGRAPH 2000)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009-07",
+          "event": "Historic Scotland and Glasgow School of Art launched the Scottish Ten, laser-scanning five Scottish and five overseas World Heritage Sites. CyArk hosts the models.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Scottish_Ten",
+            "title": "Scottish Ten"
+          }
+        }
+      ]
+    },
+    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
+      "level": 8,
+      "explainer": "tourism-risk-intelligence-platforms",
+      "explainer_text": {
+        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
+        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
+      },
+      "description": [
+        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
+        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
+        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-07-19",
+          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6842737B1/en",
+            "title": "US6842737B1 - Travel information method and associated system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-03-13",
+          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
+            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
+          }
+        }
+      ]
+    },
+    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
+      "level": 7,
+      "explainer": "digital-destination-twins",
+      "explainer_text": {
+        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
+        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+      },
+      "description": [
+        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
+        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
+        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2021",
+          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2502.00002v1",
+            "title": "Digital twins in tourism: a systematic literature review"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-03-07",
+          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
+            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         }
       ]
     }
