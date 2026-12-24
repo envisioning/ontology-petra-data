@@ -7080,6 +7080,15 @@
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
+      "explainer_text": {
+        "headline": "AR anchors a proposed building to its real site, so people can walk around it at full scale.",
+        "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
+      },
+      "description": [
+        "Augmented reality urban planning transforms city development by enabling full-scale visualization of proposed buildings and infrastructure directly within their real-world locations. This approach uses smartphones, tablets, or AR headsets to overlay 3D models onto live camera feeds, anchored by precise geospatial data. By allowing users to walk around and interact with virtual structures, AR provides an intuitive grasp of scale, massing, and contextual impact that traditional blueprints or renderings cannot match.",
+        "The core benefit lies in bridging the disconnect between planning and lived experience. AR urban planning enhances public consultation by making development proposals tangible, facilitating clearer communication and reducing misunderstandings. For planners and developers, it aids in early identification of design conflicts, potentially reducing costly revisions. Early pilot programs in municipalities have shown improved public engagement and stakeholder satisfaction, particularly for complex infrastructure projects.",
+        "As AR hardware becomes more accessible and network speeds increase, this technology is poised for wider adoption. Its integration with digital twins and participatory design platforms suggests a future of more collaborative and spatially informed urban development, where community input is more effectively integrated into the planning process."
+      ],
       "history": [
         {
           "level": 3,
