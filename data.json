@@ -8,7 +8,7 @@
     "url": "https://pdtra.gov.jo",
     "locale": "en",
     "sector": "public_authority",
-    "summary": "Petra is a World Heritage site in Jordan with towns, farms and a reserve around it. One authority runs the region with powers that elsewhere belong to several ministries. This map follows its public policies: what each one is for, who it affects and how far it has come.",
+    "summary": "Petra is a World Heritage site in Jordan with towns, farms and a reserve around it. One authority runs the region with powers that elsewhere belong to several ministries. This map follows its public policies: what each one is for, who it affects and how far it has come. It is an independent map from public pages. The authority did not make it or check it.",
     "latest_read": {
       "sentences": [
         {
@@ -6590,7 +6590,7 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-24T16:47:30.570Z",
+  "built_at": "2026-12-25T21:12:58.041Z",
   "implications": [
     {
       "id": "imp-20261123-petra-authority-signs-preliminary-agreement-with",
@@ -6875,7 +6875,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:petra",
-    "checked_at": "2026-12-24T16:47:30.559Z",
+    "checked_at": "2026-12-25T21:12:58.031Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -7011,6 +7011,71 @@
   },
   "edition": "public",
   "research": {
+    "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
+      "level": 7,
+      "explainer": "spatial-journalism",
+      "explainer_text": {
+        "headline": "Volumetric video records a news scene in 3D, so the viewer can move around inside it.",
+        "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
+      },
+      "description": [
+        "Spatial journalism immerses audiences in news events using volumetric video and spatial audio, creating a sense of embodied presence. This technology captures environments and subjects in 3D, allowing viewers to explore scenes with six degrees of freedom, moving beyond traditional flat screens. It addresses the empathy gap in reporting by enabling viewers to experience distant events, such as humanitarian crises or environmental disasters, as if they were present.",
+        "This approach is particularly valuable for underreported stories from remote or inaccessible regions. By transforming abstract statistics into tangible human experiences, spatial journalism aims to foster greater awareness and encourage action on global issues. Early implementations have emerged from collaborations between media outlets and immersive studios, with content distributed via VR headsets, WebXR platforms, and location-based installations.",
+        "As capture hardware becomes more accessible and distribution expands to mainstream devices, spatial journalism is poised to become a standard documentary tool. Its ability to create detailed 3D archives also offers a new form of historical documentation for future generations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980-06",
+          "event": "Marvin Minsky published 'Telepresence' in OMNI. The essay states the principle of high-quality sensory feedback that gives a person the sense of being present at a distant place. This is the presence principle that immersive news relies on.",
+          "confidence": "low",
+          "source": {
+            "url": "https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/%7Eminsky/papers/Telepresence.html",
+            "title": "Telepresence (OMNI, June 1980)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1995-03-31",
+          "event": "UCSD filed the 'Immersive video' patent (Moezzi, Katkere, Jain; priority 1995-03-31). It describes how multiple video views of a real scene are combined into a 3D video from which a viewer picks any viewpoint and watches a broadcast event as if present.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US5850352A",
+            "title": "US5850352A - Immersive video, including video hypermosaicing to generate from multiple video views of a scene a three-dimensional video mosaic"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010",
+          "event": "de la Peña, Weil, Slater and colleagues published immersive journalism with a demonstration that puts participants in a first-person, embodied news scene (an offshore prison interrogation room).",
+          "confidence": "low",
+          "source": {
+            "url": "https://diposit.ub.edu/dspace/handle/2445/52803",
+            "title": "Immersive journalism: immersive virtual reality for the first-person experience of news"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Emblematic Group and PBS Frontline premiered After Solitary (Solitary Confinement) at SXSW. It combines photogrammetry and volumetric capture of a solitary cell, which viewers walk around, and it won the SXSW Jury Award.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://emblematicgroup.com/experiences/solitary-confinement",
+            "title": "Solitary Confinement (After Solitary)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09",
+          "event": "The New York Times released a volumetric AR piece, Ashley Graham, in its iOS and Android app for New York Fashion Week. Metastage captured it with Microsoft's Mixed Reality Capture Studio and more than 100 cameras, and readers could view it from any angle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.moguravr.com/nyt-model-ar/",
+            "title": "NYT model AR (Ashley Graham volumetric AR)"
+          }
+        }
+      ]
+    },
     "tech:virtual-telepresence-tourism-355f3a70-e684-4823-9326-74364c4778d6": {
       "level": 6,
       "explainer": "virtual-telepresence-tourism",
@@ -7078,9 +7143,140 @@
         }
       ]
     },
+    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
+      "level": 8,
+      "explainer": "tourism-risk-intelligence-platforms",
+      "explainer_text": {
+        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
+        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
+      },
+      "description": [
+        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
+        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
+        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-07-19",
+          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6842737B1/en",
+            "title": "US6842737B1 - Travel information method and associated system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-03-13",
+          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
+            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
+          }
+        }
+      ]
+    },
+    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+      "level": 7,
+      "explainer": "accessible-tourism-assistants",
+      "explainer_text": {
+        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
+        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+      },
+      "description": [
+        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
+        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
+        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2010-12",
+          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
+          "confidence": "low",
+          "source": {
+            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
+            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2011-03",
+          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
+            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10",
+          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
+            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-09",
+          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.arxiv.org/abs/2509.07220",
+            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2025-11-25",
+          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
+            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02-18",
+          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
+            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
+          "verdict": null,
+          "about": {
+            "title": "AI-Empowered People",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
+      "explainer_text": {
+        "headline": "AR anchors a proposed building to its real site, so people can walk around it at full scale.",
+        "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
+      },
+      "description": [
+        "Augmented reality urban planning transforms city development by enabling full-scale visualization of proposed buildings and infrastructure directly within their real-world locations. This approach uses smartphones, tablets, or AR headsets to overlay 3D models onto live camera feeds, anchored by precise geospatial data. By allowing users to walk around and interact with virtual structures, AR provides an intuitive grasp of scale, massing, and contextual impact that traditional blueprints or renderings cannot match.",
+        "The core benefit lies in bridging the disconnect between planning and lived experience. AR urban planning enhances public consultation by making development proposals tangible, facilitating clearer communication and reducing misunderstandings. For planners and developers, it aids in early identification of design conflicts, potentially reducing costly revisions. Early pilot programs in municipalities have shown improved public engagement and stakeholder satisfaction, particularly for complex infrastructure projects.",
+        "As AR hardware becomes more accessible and network speeds increase, this technology is poised for wider adoption. Its integration with digital twins and participatory design platforms suggests a future of more collaborative and spatially informed urban development, where community input is more effectively integrated into the planning process."
+      ],
       "history": [
         {
           "level": 3,
@@ -7483,258 +7679,6 @@
         }
       ]
     },
-    "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
-      "level": 7,
-      "explainer": "participatory-planning-platforms",
-      "explainer_text": {
-        "headline": "Residents can explore a planning proposal online and comment on it, beyond limited public hearings.",
-        "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
-      },
-      "description": [
-        "Participatory Planning Platforms leverage digital tools to democratize urban planning, moving beyond traditional top-down approaches. These platforms integrate interactive visualizations, surveys, and deliberation features, often using GIS and 3D modeling, to allow residents to engage with spatial development proposals. By making planning documents accessible and visual, they facilitate community input, addressing local needs and potential inequalities.",
-        "The value lies in scaling participation beyond limited public hearings. Web and mobile interfaces allow residents to explore proposals, understand trade-offs, and contribute ideas conveniently. Advanced systems connect with urban digital twins for real-time impact analysis, surfacing concerns early. This transparency and documented feedback provide richer data for planners and empower diverse voices.",
-        "Cities are deploying these platforms with varying sophistication, from feedback gathering to comprehensive digital governance. While challenges like digital access and ensuring representative input persist, these tools are crucial for balancing expert knowledge with local wisdom in urban development, fostering socially legitimate and technically sound projects."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1996-07",
-          "event": "The term public participation GIS is coined at NCGIA meetings (Orono workshop, July 1996), formulating GIS use for public participation in planning.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Public_participation_geographic_information_system",
-            "title": "Public participation geographic information system"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1998-06",
-          "event": "University of Leeds puts the web-based Virtual Slaithwaite PPGIS online for a village planning exercise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ppgis.manchester.ac.uk/projects/slaithwaite",
-            "title": "The Slaithwaite Public Participation Geographical Information System"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001-12",
-          "event": "Leeds group reports live testing of two web-based public participation GIS systems, one local (Slaithwaite) and one regional, in real participation settings.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ideas.repec.org/a/sae/envirb/v28y2001i6p907-921.html",
-            "title": "Public Participation, GIS, and Cyberdemocracy: Evaluating on-Line Spatial Decision Support Systems"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-05",
-          "event": "HafenCity University CityScienceLab and MIT Media Lab run FindingPlaces in Hamburg: residents use an interactive CityScope city model linked to GIS in 34 workshops (May to July 2016, nearly 400 participants) to propose refugee housing sites; 161 sites proposed, 6 recommended for implementation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www-prod.media.mit.edu/projects/finding-places/overview/",
-            "title": "Finding Places — MIT Media Lab project overview"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-01-21",
-          "event": "City of Helsinki runs a Maptionnaire survey to start its Helsinki 2050 master plan; about 4,700 residents place over 33,000 ideas on a city map. Mapita, the company behind the product, was founded in 2011.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
-            "title": "Helsinki community engagement tool (Maptionnaire customer story)"
-          }
-        }
-      ]
-    },
-    "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
-      "level": 7,
-      "explainer": "spatial-journalism",
-      "explainer_text": {
-        "headline": "Volumetric video records a news scene in 3D, so the viewer can move around inside it.",
-        "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
-      },
-      "description": [
-        "Spatial journalism immerses audiences in news events using volumetric video and spatial audio, creating a sense of embodied presence. This technology captures environments and subjects in 3D, allowing viewers to explore scenes with six degrees of freedom, moving beyond traditional flat screens. It addresses the empathy gap in reporting by enabling viewers to experience distant events, such as humanitarian crises or environmental disasters, as if they were present.",
-        "This approach is particularly valuable for underreported stories from remote or inaccessible regions. By transforming abstract statistics into tangible human experiences, spatial journalism aims to foster greater awareness and encourage action on global issues. Early implementations have emerged from collaborations between media outlets and immersive studios, with content distributed via VR headsets, WebXR platforms, and location-based installations.",
-        "As capture hardware becomes more accessible and distribution expands to mainstream devices, spatial journalism is poised to become a standard documentary tool. Its ability to create detailed 3D archives also offers a new form of historical documentation for future generations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980-06",
-          "event": "Marvin Minsky published 'Telepresence' in OMNI. The essay states the principle of high-quality sensory feedback that gives a person the sense of being present at a distant place. This is the presence principle that immersive news relies on.",
-          "confidence": "low",
-          "source": {
-            "url": "https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/%7Eminsky/papers/Telepresence.html",
-            "title": "Telepresence (OMNI, June 1980)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995-03-31",
-          "event": "UCSD filed the 'Immersive video' patent (Moezzi, Katkere, Jain; priority 1995-03-31). It describes how multiple video views of a real scene are combined into a 3D video from which a viewer picks any viewpoint and watches a broadcast event as if present.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US5850352A",
-            "title": "US5850352A - Immersive video, including video hypermosaicing to generate from multiple video views of a scene a three-dimensional video mosaic"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010",
-          "event": "de la Peña, Weil, Slater and colleagues published immersive journalism with a demonstration that puts participants in a first-person, embodied news scene (an offshore prison interrogation room).",
-          "confidence": "low",
-          "source": {
-            "url": "https://diposit.ub.edu/dspace/handle/2445/52803",
-            "title": "Immersive journalism: immersive virtual reality for the first-person experience of news"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-03",
-          "event": "Emblematic Group and PBS Frontline premiered After Solitary (Solitary Confinement) at SXSW. It combines photogrammetry and volumetric capture of a solitary cell, which viewers walk around, and it won the SXSW Jury Award.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://emblematicgroup.com/experiences/solitary-confinement",
-            "title": "Solitary Confinement (After Solitary)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "The New York Times released a volumetric AR piece, Ashley Graham, in its iOS and Android app for New York Fashion Week. Metastage captured it with Microsoft's Mixed Reality Capture Studio and more than 100 cameras, and readers could view it from any angle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.moguravr.com/nyt-model-ar/",
-            "title": "NYT model AR (Ashley Graham volumetric AR)"
-          }
-        }
-      ]
-    },
-    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
-      "level": 7,
-      "explainer": "accessible-tourism-assistants",
-      "explainer_text": {
-        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
-        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
-      },
-      "description": [
-        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
-        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
-        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2025-09",
-          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.arxiv.org/abs/2509.07220",
-            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2025-11-25",
-          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
-            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-02-18",
-          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
-            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
-          "verdict": null,
-          "about": {
-            "title": "AI-Empowered People",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
-        }
-      ]
-    },
-    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
-      "level": 8,
-      "explainer": "tourism-risk-intelligence-platforms",
-      "explainer_text": {
-        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
-        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
-      },
-      "description": [
-        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
-        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
-        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-07-19",
-          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6842737B1/en",
-            "title": "US6842737B1 - Travel information method and associated system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-03-13",
-          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
-            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
-          }
-        }
-      ]
-    },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
       "level": 7,
       "explainer": "cultural-heritage-preservation",
@@ -7854,6 +7798,71 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        }
+      ]
+    },
+    "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
+      "level": 7,
+      "explainer": "participatory-planning-platforms",
+      "explainer_text": {
+        "headline": "Residents can explore a planning proposal online and comment on it, beyond limited public hearings.",
+        "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
+      },
+      "description": [
+        "Participatory Planning Platforms leverage digital tools to democratize urban planning, moving beyond traditional top-down approaches. These platforms integrate interactive visualizations, surveys, and deliberation features, often using GIS and 3D modeling, to allow residents to engage with spatial development proposals. By making planning documents accessible and visual, they facilitate community input, addressing local needs and potential inequalities.",
+        "The value lies in scaling participation beyond limited public hearings. Web and mobile interfaces allow residents to explore proposals, understand trade-offs, and contribute ideas conveniently. Advanced systems connect with urban digital twins for real-time impact analysis, surfacing concerns early. This transparency and documented feedback provide richer data for planners and empower diverse voices.",
+        "Cities are deploying these platforms with varying sophistication, from feedback gathering to comprehensive digital governance. While challenges like digital access and ensuring representative input persist, these tools are crucial for balancing expert knowledge with local wisdom in urban development, fostering socially legitimate and technically sound projects."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1996-07",
+          "event": "The term public participation GIS is coined at NCGIA meetings (Orono workshop, July 1996), formulating GIS use for public participation in planning.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Public_participation_geographic_information_system",
+            "title": "Public participation geographic information system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1998-06",
+          "event": "University of Leeds puts the web-based Virtual Slaithwaite PPGIS online for a village planning exercise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ppgis.manchester.ac.uk/projects/slaithwaite",
+            "title": "The Slaithwaite Public Participation Geographical Information System"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001-12",
+          "event": "Leeds group reports live testing of two web-based public participation GIS systems, one local (Slaithwaite) and one regional, in real participation settings.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ideas.repec.org/a/sae/envirb/v28y2001i6p907-921.html",
+            "title": "Public Participation, GIS, and Cyberdemocracy: Evaluating on-Line Spatial Decision Support Systems"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-05",
+          "event": "HafenCity University CityScienceLab and MIT Media Lab run FindingPlaces in Hamburg: residents use an interactive CityScope city model linked to GIS in 34 workshops (May to July 2016, nearly 400 participants) to propose refugee housing sites; 161 sites proposed, 6 recommended for implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www-prod.media.mit.edu/projects/finding-places/overview/",
+            "title": "Finding Places — MIT Media Lab project overview"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-01-21",
+          "event": "City of Helsinki runs a Maptionnaire survey to start its Helsinki 2050 master plan; about 4,700 residents place over 33,000 ideas on a city map. Mapita, the company behind the product, was founded in 2011.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
+            "title": "Helsinki community engagement tool (Maptionnaire customer story)"
+          }
         }
       ]
     }
