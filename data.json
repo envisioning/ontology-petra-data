@@ -4199,6 +4199,19 @@
       ],
       "min_verified_signals": 0,
       "max_signal_age_days": 365,
+      "current_answer": "Live today: Cabinet's 2026 Administrative Organization System, PDTRA's fee-exemption package, PM Hassan's ban on free official entry, and the 46M JOD debt rescheduling. Still on their way: the 16 electric visitor buses tender, Rajef $60M resort EIA, and formal buffer-zone/light-industry implementation.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260831-pdtra-admin-system-2026",
+        "sig-20261203-petra-authority-starts-rescheduling-about-46-mil",
+        "sig-20261216-prime-minister-hassan-tells-public-bodies-to-sto",
+        "sig-20261123-petra-16-electric-buses"
+      ],
+      "flip_conditions": [
+        "PDTRA awards the 16 electric visitor buses contract and publishes binding buffer-zone and light-industry tenders in H1 2027",
+        "Parliamentary or fiscal constraints freeze the 2026 administrative restructuring or stall debt rescheduling terms"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -4210,6 +4223,19 @@
       ],
       "min_verified_signals": 0,
       "max_signal_age_days": 365,
+      "current_answer": "Buffer-zone boundaries, Umm Sayhoun housing, light-industry job zones (despite Ma'an having Jordan's highest Q3 2026 unemployment), and an authority-level working-animal bylaw remain open—held up by overlapping national land laws, cash-strapped PDTRA finances, and local political sensitivity.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261208-maan-unemployment-q3",
+        "sig-20260910-real-estate-law-17",
+        "sig-20260130-peta-petra-animals",
+        "sig-20261101-pdtra-board-sworn-in"
+      ],
+      "flip_conditions": [
+        "The newly sworn-in PDTRA Board of Commissioners gazettes a binding reserve-level working-animal bylaw and tenders light-industry plots",
+        "Cabinet clarifies statutory supremacy between Amended Real Estate Ownership Law 17 and PDTRA's regional land bylaw around the buffer zone"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -4222,6 +4248,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Three binding deadlines cluster before mid-2027: Cabinet's 5M JOD wage-support package expires December 31, 2026; municipal elections are set for April 27, 2027; and PDTRA must finalize 46M JOD debt rescheduling terms and 2027 recovery plans with JITOA before summer.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260729-petra-relief-package",
+        "sig-20261116-municipal-elections-date",
+        "sig-20261203-petra-authority-starts-rescheduling-about-46-mil",
+        "sig-20261206-pdtra-jitoa-mou"
+      ],
+      "flip_conditions": [
+        "Cabinet extends tourism payroll and social-security subsidies into 2027 until Petra hotel occupancy exceeds 40%",
+        "Debt rescheduling with the Cities and Villages Development Bank closes with multi-year principal relief before Q2 2027"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -4234,6 +4273,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Families in Umm Sayhoun face tightening land and livelihood rules simultaneously: Amended Real Estate Law 17 and Local Administration Law 16 intersect with reserve-boundary enforcement, while the April 2027 municipal vote and Ma'an's peak unemployment make housing and jobs politically acute.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20260910-real-estate-law-17",
+        "sig-20260910-local-administration-law-16",
+        "sig-20261116-municipal-elections-date",
+        "sig-20261208-maan-unemployment-q3"
+      ],
+      "flip_conditions": [
+        "PDTRA approves serviced residential expansion plots and local employment quotas in Wadi Musa and Umm Sayhoun ahead of April 2027",
+        "Renewed reserve-encroachment fines or land-title disputes trigger formal community protests before the municipal election"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -4246,6 +4298,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "When foreign arrivals drop—down 17.8% through September 2026 with hotel occupancy at 12% and ~32 hotels closed—ticket revenue collapses, forcing PDTRA to reschedule 46M JOD in debt, grant local fee waivers, and rely on Cabinet relief while Ryanair's exit raises the urgency of longer stays.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261009-petra-9m-visitors-362k",
+        "sig-20261002-hotel-occupancy-12",
+        "sig-20260721-pdtra-debt-exemptions-package",
+        "sig-20261208-ryanair-exits-jordan"
+      ],
+      "flip_conditions": [
+        "Foreign daily arrivals sustain above 2,500/day for two consecutive quarters and Petra hotel occupancy recovers past 50%",
+        "European low-cost or legacy carriers replace Ryanair's lost seat capacity into Amman and Aqaba before winter 2027"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
@@ -5890,6 +5955,111 @@
       ]
     },
     {
+      "tech_id": "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4",
+      "relevance": "medium",
+      "discovery_hop": "direct",
+      "org_context": "Links Jordan Pass validation, digital bulk tour-operator ticketing, and visitor identity checks at the Petra Visitor Centre.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-jordan-pass",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Biometric Digital National Identity Systems",
+      "canonical_summary": "Nigeria, Ghana, Kenya deploy biometric national ID systems enabling access to services",
+      "collection_label": null,
+      "metric1": 9,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:national-digital-property-address-system-2ecd6391-a9a3-43a2-addb-4aab2afa8ced",
+          "title": "National Digital Property Address System",
+          "summary": "Ghana's digital address system assigns unique codes to 5x5m squares nationwide",
+          "score": 0.666205
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Restores Nabataean-inspired check dams, diversion channels, and Wadi Musa drainage to protect visitors and monuments from flash floods.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-flood-warning",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Climate-Adaptive Infrastructure",
+      "canonical_summary": "Buildings and infrastructure that self-cool and adapt to floods without external power",
+      "collection_label": "applications",
+      "metric1": 7,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae",
+          "title": "Multi-Scale Climate Simulation Engines",
+          "summary": "AI-enhanced climate models simulating weather and climate from global to city scale",
+          "score": 0.668109
+        },
+        {
+          "tech_id": "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a",
+          "title": "Floating Homes for Climate Adaptation",
+          "summary": "Buoyant homes rise with water levels for flood and sea level rise adaptation",
+          "score": 0.728032
+        },
+        {
+          "tech_id": "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f",
+          "title": "Resilient Microgrids",
+          "summary": "Self-contained power systems that disconnect from the main grid during outages",
+          "score": 0.670587
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Monitors visitor density and queue flow through the narrow Siq canyon and Treasury plaza as international arrivals recover.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-tourism-master-plan",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Crowd Affect Management Platforms",
+      "canonical_summary": "Platforms monitoring and influencing group emotions in real-time using sensors and AI",
+      "collection_label": null,
+      "metric1": 7,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:adaptive-stimuli-generators-2c62483a-9a19-4d66-9a0c-f576825d9230",
+          "title": "Adaptive Stimuli Generators",
+          "summary": "Real-time audio-visual environments adapt to user brainwave patterns via EEG feedback",
+          "score": 0.679734
+        },
+        {
+          "tech_id": "tech:emotional-contagion-models-373d8489-7d93-4dc4-b5cb-80ef333b0770",
+          "title": "Emotional Contagion Models",
+          "summary": "Models simulating emotional spread in social networks, using computational and epidemiological principles",
+          "score": 0.772883
+        },
+        {
+          "tech_id": "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a",
+          "title": "Multimodal Emotion AI",
+          "summary": "Algorithms integrating facial, voice, body language, and biosignals for emotion interpretation",
+          "score": 0.726864
+        }
+      ]
+    },
+    {
       "tech_id": "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53",
       "relevance": "medium",
       "discovery_hop": "direct",
@@ -5913,6 +6083,39 @@
           "title": "Spatial Journalism",
           "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:cultural-heritage-preservation-platforms-e255ef7a-554a-4413-ac32-c010a24ef9de",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Tracks conservation interventions, water-infiltration repairs, and monument condition across Petra's carved sandstone facades including the Palace Tomb.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-management-plan",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Cultural Heritage Preservation Platforms",
+      "canonical_summary": "Digital systems documenting traditions, languages, and cultural practices at risk of disappearing",
+      "collection_label": "applications",
+      "metric1": 6,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:regenerative-tourism-marketplaces-8abc5397-e6e3-42ed-a60b-f58867789b0a",
+          "title": "Regenerative Tourism Marketplaces",
+          "summary": "Booking platforms for verified community-owned, low-impact travel experiences",
+          "score": 0.715411
+        },
+        {
+          "tech_id": "tech:virtual-telepresence-tourism-355f3a70-e684-4823-9326-74364c4778d6",
+          "title": "Virtual & Telepresence Tourism",
+          "summary": "Immersive remote travel via VR, 360° video, and telepresence robots",
+          "score": 0.700117
         }
       ]
     },
@@ -5956,6 +6159,189 @@
       ]
     },
     {
+      "tech_id": "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9",
+      "relevance": "medium",
+      "discovery_hop": "direct",
+      "org_context": "Models buffer-zone land parcels, Wadi Musa traffic rerouting, and Umm Sayhoun housing expansion under PDTRA's regional planning powers.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-buffer-zone",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Digital Twin Cities & Regions",
+      "canonical_summary": "Real-time virtual city replicas mirror physical infrastructure for planning and simulation",
+      "collection_label": null,
+      "metric1": 8,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c",
+          "title": "Smart City Infrastructure Networks",
+          "summary": "Unified digital networks connecting city traffic, utilities, and public services",
+          "score": 0.736813
+        },
+        {
+          "tech_id": "tech:industrial-metaverse-a687352e-6fbe-44a4-9bb5-5c0726ee7e95",
+          "title": "Industrial Metaverse",
+          "summary": "Persistent 3D digital twins of factories for real-time monitoring and control",
+          "score": 0.735095
+        },
+        {
+          "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
+          "title": "Network Digital Twin",
+          "summary": "Virtual replica of telecom infrastructure for real-time monitoring and predictive management",
+          "score": 0.804432
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Connects wadi rainfall gauges, rock-fracture extensometers, and microclimate sensors across the Petra Archaeological Park.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-flood-warning",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Field IoT Sensor Networks",
+      "canonical_summary": "Wireless sensor networks for continuous farm monitoring of soil, weather, and equipment",
+      "collection_label": null,
+      "metric1": 9,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:crop-computer-vision-5986f631-a627-4e1d-9399-7415fc3d4c8d",
+          "title": "Crop Computer Vision",
+          "summary": "AI-powered plant health monitoring for early pest, disease, and deficiency detection",
+          "score": 0.672058
+        },
+        {
+          "tech_id": "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631",
+          "title": "Autonomous Field Robots",
+          "summary": "Robots for precision farming: harvesting, weeding, and crop monitoring",
+          "score": 0.701202
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Maps millimeter-scale sandstone fissure movement and rockfall hazard zones along the Siq walls and Nabataean tomb facades.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-antiquities-law",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "LiDAR (Light Detection and Ranging)",
+      "canonical_summary": "Laser-based mapping that creates precise 3D models of urban environments and infrastructure",
+      "collection_label": "Hardware",
+      "metric1": 9,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:active-monitoring-drone-be61cb89-d920-4799-9ebd-f0ce927d0a03",
+          "title": "Active Monitoring Drone",
+          "summary": "Autonomous drones collecting real-time urban infrastructure, traffic, and environmental data",
+          "score": 0.69142
+        },
+        {
+          "tech_id": "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6",
+          "title": "Hyperspectral Imaging",
+          "summary": "Advanced imaging identifies materials and monitors urban environments across hundreds of wavelengths",
+          "score": 0.720468
+        },
+        {
+          "tech_id": "tech:spatial-computing-2a52fac1-f071-4d18-9c04-04c662649c4f",
+          "title": "Spatial Computing",
+          "summary": "Integrates digital content with physical spaces for interactive 3D environments",
+          "score": 0.68326
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Improves short-lead flash-flood nowcasting across the Wadi Musa catchment to trigger timely Siq evacuations.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-flood-warning",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Machine Learning Weather Forecasting",
+      "canonical_summary": "ML weather forecasts are faster and more accurate than physics-based models",
+      "collection_label": "Software",
+      "metric1": 7,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:autonomous-sustainability-monitoring-ab384aa9-f2d7-42e8-8731-ddd7ab381786",
+          "title": "Autonomous Sustainability Monitoring",
+          "summary": "AI-powered sensor networks track urban air quality, energy, and waste in real-time",
+          "score": 0.643732
+        },
+        {
+          "tech_id": "tech:light-pollution-modeling-skyglow-simulation-b6dc9f43-6be4-4c00-843c-1138cacbec72",
+          "title": "Light Pollution Modeling & Skyglow Simulation",
+          "summary": "Modeling tools that predict glare, trespass, and skyglow to support dark-sky compliant design.",
+          "score": 0.661873
+        },
+        {
+          "tech_id": "tech:ai-project-controls-risk-forecasting-0432ec01-7471-4cb2-9ac6-9027caafae6a",
+          "title": "AI Project Controls & Risk Forecasting",
+          "summary": "AI forecasts project delay and cost risk using ML on schedules, RFIs, and field data",
+          "score": 0.658821
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Coordinates PDTRA's electric club cars, 16 tendered electric visitor buses, and Golden Triangle shuttles linking Petra, Wadi Rum, and Aqaba.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-animals",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Mobility-as-a-Service Superapps",
+      "canonical_summary": "Unified platforms for journey planning, ticketing, visas, and payments across all travel modes",
+      "collection_label": "applications",
+      "metric1": 8,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f",
+          "title": "Accessible Tourism Assistants",
+          "summary": "AI assistants personalizing travel for disabled individuals with detailed accessibility data",
+          "score": 0.697119
+        },
+        {
+          "tech_id": "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be",
+          "title": "Mobility as a Service",
+          "summary": "Integrated urban mobility platform for seamless travel planning, booking, and payment",
+          "score": 0.864936
+        }
+      ]
+    },
+    {
       "tech_id": "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b",
       "relevance": "watch",
       "discovery_hop": "direct",
@@ -5993,6 +6379,117 @@
           "score": 0.71449
         }
       ]
+    },
+    {
+      "tech_id": "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Creates high-resolution 3D architectural baselines for UNESCO–Italy conservation works on the Palace Tomb and eroded monuments.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-whc-decision",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Photogrammetry Capture Rigs",
+      "canonical_summary": "Multi-camera arrays capture real-world objects and actors as game-ready assets",
+      "collection_label": null,
+      "metric1": 7,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:automatic-lod-generation-6697e6e7-021d-4008-b9c1-5f9166312083",
+          "title": "Automatic LOD Generation",
+          "summary": "ML-driven mesh simplification for optimized game engine assets",
+          "score": 0.652871
+        },
+        {
+          "tech_id": "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905",
+          "title": "Volumetric Capture Studios",
+          "summary": "3D hologram capture rigs for games and XR, creating navigable actor assets",
+          "score": 0.780177
+        },
+        {
+          "tech_id": "tech:neural-radiance-fields-nerf-streaming-a54f5cb2-12c3-4d4c-b1bc-d647bf389633",
+          "title": "Neural Radiance Fields (NeRF) Streaming",
+          "summary": "Learned volumetric scenes streamed to clients for local rendering of new viewpoints",
+          "score": 0.666568
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
+      "relevance": "medium",
+      "discovery_hop": "direct",
+      "org_context": "Pairs acoustic, seismic, and water-level arrays inside wadi channels to detect flash-flood surges and rockfalls in real time.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-reserve-bylaw",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Sensor Arrays",
+      "canonical_summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
+      "collection_label": null,
+      "metric1": 5,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d",
+          "title": "Remote Weapons System Disabling",
+          "summary": "Reported UAP capability to remotely disable aircraft avionics, weapons systems, and military electronics during encounte",
+          "score": 0.743649
+        },
+        {
+          "tech_id": "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983",
+          "title": "Cloaking",
+          "summary": "Reducing detection across optical, radar, infrared, and other electromagnetic sensing modes",
+          "score": 0.741486
+        },
+        {
+          "tech_id": "tech:directed-energy-paralysis-arrays-bd46c872-d905-426a-9fa7-e33611c01103",
+          "title": "Directed-Energy Paralysis Arrays",
+          "summary": "Non-lethal beam systems claimed to temporarily disrupt neuromuscular control in biological targets",
+          "score": 0.698864
+        }
+      ]
+    },
+    {
+      "tech_id": "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Tracks regional airspace advisories, carrier withdrawals, and booking volatility so PDTRA can size its risk account and relief packages.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "pol-risk-account",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Tourism Risk Intelligence Platforms",
+      "canonical_summary": "Geospatial analytics aggregate health, climate, and geopolitical data for travel risk assessment",
+      "collection_label": "software",
+      "metric1": 8,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f",
+          "title": "Accessible Tourism Assistants",
+          "summary": "AI assistants personalizing travel for disabled individuals with detailed accessibility data",
+          "score": 0.762471
+        },
+        {
+          "tech_id": "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3",
+          "title": "Digital Destination Twins",
+          "summary": "Virtual destination replicas simulating tourist flows for optimized visitor management",
+          "score": 0.718673
+        }
+      ]
     }
   ],
   "signals": [
@@ -6020,6 +6517,65 @@
       ],
       "grounding": "verified",
       "grounding_rationale": "The quote is on the page, checked on 2026-12-22.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20260321-petra-flash-flood-warning",
+      "pocket": "events",
+      "title": "PDTRA issues flash flood warning and urges visitors away from wadi beds",
+      "summary": "During a March 2026 low-pressure storm system, the Petra Development and Tourism Region Authority warned residents and visitors to stay away from valleys, low-lying areas, and flood channels amid heavy rainfall.",
+      "observed_at": "2026-03-21",
+      "tech_ids": [
+        "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+        "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6"
+      ],
+      "target_node_ids": [
+        "pol-flood-warning",
+        "visitors",
+        "pdtra"
+      ],
+      "sources": [
+        {
+          "url": "https://en.royanews.com/%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84-%D9%88%D8%AA%D8%AF%D8%B9%D9%88/",
+          "title": "Petra Development and Tourism Region Authority warns of flash floods and urges people to stay away from wadi beds - Roya News",
+          "excerpt": "The Petra Development and Tourism Region Authority called on citizens and visitors to exercise extreme caution and stay away from valleys and areas where flash floods collect during the period of the low-pressure system, in order to preserve their safety.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20260406-petra-inclusive-tourism",
+      "pocket": "events",
+      "title": "PDTRA launches inclusive tourism and accessibility building-code training",
+      "summary": "PDTRA's Sustainable Development Commissioner launched specialized training with the Higher Council for the Rights of Persons with Disabilities covering disability rights, accessibility building codes, and urban design for authority engineers.",
+      "observed_at": "2026-04-06",
+      "tech_ids": [
+        "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407"
+      ],
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "pdtra",
+        "visitors"
+      ],
+      "sources": [
+        {
+          "url": "https://alghad.com/Section-137/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7-%D8%AA%D9%86%D9%81%D8%B0-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D9%85%D8%AC%D8%A9-2073869",
+          "title": "سلطة البترا تنفذ برامج تدريبية لتعزيز خدمات السياحة الدامجة - جريدة الغد",
+          "excerpt": "يتضمن تدريبا متخصصا بعنوان: \"متطلبات إمكانية الوصول - كودة البناء\"، يستهدف مهندسي السلطة، بهدف تعزيز قدراتهم على تطبيق معايير إمكانية الوصول في التصميم والتخطيط العمراني والحضري.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
       "grounding_override": null
     },
     {
@@ -6076,6 +6632,35 @@
       "grounding_override": null
     },
     {
+      "id": "sig-20260721-pdtra-debt-exemptions-package",
+      "pocket": "events",
+      "title": "PDTRA approves fee exemptions and debt settlement package for tourism sector",
+      "summary": "PDTRA approved a relief package of fee exemptions and debt settlements for Petra's tourism and commercial sectors to cushion businesses against the geopolitical downturn.",
+      "observed_at": "2026-07-21",
+      "tech_ids": [
+        "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f"
+      ],
+      "target_node_ids": [
+        "pol-rent-relief",
+        "hotels",
+        "vendors"
+      ],
+      "sources": [
+        {
+          "url": "https://alghad.com/Section-187/%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7-%D8%AA%D8%B7%D9%84%D9%82-%D8%AD%D8%B2%D9%85%D8%A9-%D8%A5%D8%B9%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D8%A7%D8%AA-%D8%AF%D9%8A%D9%88%D9%86-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A-2088112",
+          "title": "سلطة البترا تطلق حزمة إعفاءات وتسويات ديون لدعم القطاع السياحي - جريدة الغد",
+          "excerpt": "أقرت سلطة إقليم البترا التنموي السياحي حزمة من الإعفاءات والتسهيلات لدعم القطاعين السياحي والتجاري في الإقليم، في إطار الجهود الحكومية للتخفيف من تداعيات الأزمة والظروف الجيوسياسية الراهنة.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
+      "grounding_override": null
+    },
+    {
       "id": "sig-20260729-petra-relief-package",
       "pocket": "legislation",
       "title": "The Cabinet supports tourism in Petra with 5 million dinars",
@@ -6099,6 +6684,35 @@
       ],
       "grounding": "verified",
       "grounding_rationale": "The quote is on the page, checked on 2026-12-22.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20260831-pdtra-admin-system-2026",
+      "pocket": "events",
+      "title": "Cabinet approves new Administrative Organization System for PDTRA",
+      "summary": "Jordan's Council of Ministers approved a new Administrative Organization System for PDTRA to modernize internal coordination, institutional efficiency, and tourism service delivery across the UNESCO region.",
+      "observed_at": "2026-08-31",
+      "tech_ids": [
+        "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9"
+      ],
+      "target_node_ids": [
+        "pol-organisation-bylaw",
+        "cabinet",
+        "pdtra"
+      ],
+      "sources": [
+        {
+          "url": "https://en.altaj.news/jordan/2297/",
+          "title": "Government Approves New Administrative System for Petra Development and Tourism Region Authority - Altaj News",
+          "excerpt": "The Council of Ministers approved the Administrative Organization System for the Petra Development and Tourism Region Authority for the year 2026.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
       "grounding_override": null
     },
     {
@@ -6240,6 +6854,64 @@
       "grounding_override": null
     },
     {
+      "id": "sig-20261009-petra-9m-visitors-362k",
+      "pocket": "events",
+      "title": "Petra logs 362,215 visitors in Jan–Sep 2026 as foreign arrivals lag 17.8%",
+      "summary": "Nine-month 2026 data showed Petra recorded 362,215 total visitors (-2.8% YoY) with foreign arrivals down 17.8% to 184,387, underscoring uneven recovery even as Jordan expands its Gulf marketing push and PDTRA upgrades Wadi Musa.",
+      "observed_at": "2026-10-09",
+      "tech_ids": [
+        "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f"
+      ],
+      "target_node_ids": [
+        "pol-entry-fees",
+        "hotels",
+        "visitors"
+      ],
+      "sources": [
+        {
+          "url": "https://www.travelandtourworld.com/news/article/uf2t4cxaz0n3/",
+          "title": "Jordan Tourism Builds Its Gulf Visitor Push While Petra Awaits a Broader Comeback - Travel And Tour World",
+          "excerpt": "For January to September, Petra recorded 362,215 visitors, down 2.8% from 372,779 in the same period a year earlier. The sharpest difference appeared among foreign visitors. Petra recorded 184,387 during the first nine months of 2026, compared with 224,296 a year earlier, a fall of 17.8%.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20261101-pdtra-board-sworn-in",
+      "pocket": "events",
+      "title": "Three new PDTRA commissioners sworn in before Prime Minister Hassan",
+      "summary": "Following Royal approval of a Cabinet appointment decision, Dr. Maram Al-Fraihat (Deputy Chair), Dr. Sami Al-Hasanat (Reserve Management Commissioner), and Yousef Al-Awadat were sworn in to PDTRA's Board of Commissioners.",
+      "observed_at": "2026-11-01",
+      "tech_ids": [
+        "tech:cultural-heritage-preservation-platforms-e255ef7a-554a-4413-ac32-c010a24ef9de"
+      ],
+      "target_node_ids": [
+        "board",
+        "pm",
+        "pow-reserve"
+      ],
+      "sources": [
+        {
+          "url": "https://alsaa.net/article/655753/%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D9%85%D9%81%D9%88%D8%B6%D9%8A-%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7-%D9%8A%D8%A4%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1",
+          "title": "أعضاء في مجلس مفوضي سلطة إقليم البترا يؤدون اليمين القانونية - مدار الساعة",
+          "excerpt": "أدى أعضاء في مجلس مفوضي سلطة إقليم البترا التنموي السياحي، القسم القانوني أمام رئيس الوزراء الدكتور جعفر حسان اليوم الأحد، وذلك بعد صدور الإرادة الملكية السامية بالموافقة على قرار مجلس الوزراء بتعيينهم.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
+      "grounding_override": null
+    },
+    {
       "id": "sig-20261116-gem-5m-visitors",
       "pocket": "competition",
       "title": "Grand Egyptian Museum passes 5 million visitors",
@@ -6315,6 +6987,36 @@
       ],
       "grounding": "verified",
       "grounding_rationale": "The quote is on the page, checked on 2026-12-22.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20261123-petra-16-electric-buses",
+      "pocket": "events",
+      "title": "PDTRA tenders 16 electric visitor buses and plans Golden Triangle transit network",
+      "summary": "PDTRA Chief Commissioner Adnan Al-Sawaeer announced an active tender to supply and operate 16 electric visitor buses—Jordan's first dedicated heritage e-bus fleet—alongside design studies for a regular eco-transit network linking Petra, Wadi Rum, and Aqaba.",
+      "observed_at": "2026-11-23",
+      "tech_ids": [
+        "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407",
+        "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434"
+      ],
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "pol-animals",
+        "visitors"
+      ],
+      "sources": [
+        {
+          "url": "https://royanews.com/%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7-16-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84/",
+          "title": "سلطة البترا : 16 حافلة كهربائية لتعزيز النقل السياحي المستدام - رؤيا نيوز",
+          "excerpt": "وقال رئيس مجلس مفوضي السلطة المهندس عدنان السواعير، إن مشروع الحافلات الكهربائية مطروح حاليا كعطاء، وتعمل السلطة على استكمال إجراءاته تمهيدا لإحالته والبدء بتنفيذه قبل نهاية العام الحالي.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
       "grounding_override": null
     },
     {
@@ -6422,6 +7124,35 @@
       ],
       "grounding": "verified",
       "grounding_rationale": "The quote was found on the page on 2026-12-22. Source: Umm Sayhoun, from the watchlist \"Umm Sayhoun and the reserve\".",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20261206-pdtra-jitoa-mou",
+      "pocket": "events",
+      "title": "PDTRA and JITOA sign MoU to expand Petra's global marketing and tourism product",
+      "summary": "PDTRA and the Jordan Inbound Tour Operators Association signed a Memorandum of Understanding to coordinate global promotional campaigns, market research, workforce training, and expanded multi-day tourism products for Petra.",
+      "observed_at": "2026-12-06",
+      "tech_ids": [
+        "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4"
+      ],
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "hotels",
+        "vendors"
+      ],
+      "sources": [
+        {
+          "url": "https://jitoa.org/en/MediaCenter/122",
+          "title": "PDTRA and JITOA Sign Memorandum of Understanding to Boost Petra’s Global Marketing and Tourism Product - JITOA",
+          "excerpt": "The Petra Development and Tourism Region Authority (PDTRA) and the Jordan Inbound Tour Operators Association (JITOA) signed a Memorandum of Understanding to strengthen cooperation in tourism marketing, product development, and international visitor attraction for Petra.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-26T13:10:00.000Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was verified verbatim on the live source page on 2026-12-26.",
       "grounding_override": null
     },
     {
@@ -6590,8 +7321,116 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-25T21:12:58.041Z",
+  "built_at": "2026-12-26T13:18:46.590Z",
   "implications": [
+    {
+      "id": "imp-20260321-petra-flash-flood-warning",
+      "signal_id": "sig-20260321-petra-flash-flood-warning",
+      "target_node_ids": [
+        "pol-flood-warning",
+        "visitors",
+        "pdtra"
+      ],
+      "direction": "threat",
+      "impact_summary": "Recurring spring flash-flood alerts keep real-time hydrological monitoring and rapid Siq evacuation protocols essential for visitor safety.",
+      "belief_delta": "Previously treated Petra's flood warning system as a settled post-2018 fix; March 2026 alerts confirm flash-flood hazard remains an active seasonal operating constraint.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20260406-petra-inclusive-tourism",
+      "signal_id": "sig-20260406-petra-inclusive-tourism",
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "pdtra",
+        "visitors"
+      ],
+      "direction": "opportunity",
+      "impact_summary": "Embedding accessibility building codes into PDTRA's engineering staff expands Petra's addressable visitor base alongside electric park shuttles.",
+      "belief_delta": "Previously assumed accessibility upgrades were limited to ad-hoc golf carts inside the Siq; training PDTRA engineers embeds universal access into regional urban design.",
+      "time_horizon": "1-3y",
+      "confidence": "medium",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20260721-pdtra-debt-exemptions-package",
+      "signal_id": "sig-20260721-pdtra-debt-exemptions-package",
+      "challenge_id": "chg-crisis",
+      "target_node_ids": [
+        "pol-rent-relief",
+        "hotels",
+        "vendors"
+      ],
+      "direction": "operational_shift",
+      "impact_summary": "Local fee waivers and debt settlements keep distressed hotels and shops afloat while further compressing PDTRA's own municipal revenue.",
+      "belief_delta": "Previously assumed crisis relief flowed solely from Cabinet transfers; PDTRA's own fee exemptions show the authority absorbing direct local revenue hits to preserve business continuity.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20260831-pdtra-admin-system-2026",
+      "signal_id": "sig-20260831-pdtra-admin-system-2026",
+      "target_node_ids": [
+        "pol-organisation-bylaw",
+        "cabinet",
+        "pdtra"
+      ],
+      "direction": "operational_shift",
+      "impact_summary": "Approving a new administrative bylaw restructures PDTRA's internal directorates to tighten accountability across reserve protection and municipal services.",
+      "belief_delta": "Previously treated PDTRA's internal organisation bylaw as static; Cabinet approval of a 2026 administrative overhaul actively reshapes how reserve and municipal units coordinate.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20261009-petra-9m-visitors-362k",
+      "signal_id": "sig-20261009-petra-9m-visitors-362k",
+      "challenge_id": "chg-crisis",
+      "target_node_ids": [
+        "pol-entry-fees",
+        "hotels",
+        "visitors"
+      ],
+      "direction": "threat",
+      "impact_summary": "A 17.8% drop in high-paying foreign visitors through September leaves Petra's ticket income far below pre-crisis levels even when domestic visits cushion headline headcounts.",
+      "belief_delta": "Previously assumed headline visitor stability meant revenue recovery; splitting out foreign arrivals (-17.8%) exposes why PDTRA and hotels face acute cash-flow stress.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20261101-pdtra-board-sworn-in",
+      "signal_id": "sig-20261101-pdtra-board-sworn-in",
+      "target_node_ids": [
+        "board",
+        "pm",
+        "pow-reserve"
+      ],
+      "direction": "operational_shift",
+      "impact_summary": "Swearing in a refreshed Board of Commissioners—including a dedicated Reserve Management Commissioner—resets executive leadership ahead of 2027 debt, buffer-zone, and UNESCO milestones.",
+      "belief_delta": "Previously tracked PDTRA's stalled policies under an unchanged executive roster; appointing three new commissioners creates a fresh decision window for 2027 implementation.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20261123-petra-16-electric-buses",
+      "signal_id": "sig-20261123-petra-16-electric-buses",
+      "challenge_id": "chg-stay-longer",
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "pol-animals",
+        "visitors"
+      ],
+      "direction": "opportunity",
+      "impact_summary": "Deploying 16 electric visitor buses and linking the Golden Triangle cuts emissions around the reserve while creating a regional transit spine that encourages multi-night southern Jordan stays.",
+      "belief_delta": "Previously assumed zero-emission transport in Petra was limited to small club cars inside the Siq; tendering 16 electric buses scales clean mobility across the Golden Triangle.",
+      "time_horizon": "1-3y",
+      "confidence": "high",
+      "status": "accepted"
+    },
     {
       "id": "imp-20261123-petra-authority-signs-preliminary-agreement-with",
       "signal_id": "sig-20261123-petra-authority-signs-preliminary-agreement-with",
@@ -6604,6 +7443,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A resort at Rajef could make visits longer, which the master plan asks for. It first needs environmental and heritage studies.",
+      "belief_delta": "Previously assumed private hospitality investment in Petra was frozen by the 2026 hotel closures; Thabat's $60M Rajef resort agreement signals long-horizon investor appetite contingent on EIA clearance.",
       "time_horizon": "3-5y",
       "confidence": "medium",
       "status": "accepted"
@@ -6617,8 +7457,25 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "The authority owes several times its yearly income from 2024, so the new terms decide what is left for projects.",
+      "belief_delta": "Previously assumed PDTRA's multi-year capital master plan could be self-funded from ticket receipts; rescheduling 46M JOD in debt makes creditor terms the binding constraint on new projects.",
       "time_horizon": "0-12m",
       "confidence": "medium",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20261206-pdtra-jitoa-mou",
+      "signal_id": "sig-20261206-pdtra-jitoa-mou",
+      "challenge_id": "chg-stay-longer",
+      "target_node_ids": [
+        "pol-tourism-master-plan",
+        "hotels",
+        "vendors"
+      ],
+      "direction": "opportunity",
+      "impact_summary": "Aligning PDTRA directly with inbound tour operators strengthens itinerary design needed to convert day-trippers into multi-night guests after Ryanair's Jordan exit.",
+      "belief_delta": "Previously assumed Petra relied primarily on national Jordan Tourism Board campaigns; a direct PDTRA–JITOA pact brings private inbound operators into product and length-of-stay design.",
+      "time_horizon": "0-12m",
+      "confidence": "high",
       "status": "accepted"
     },
     {
@@ -6631,6 +7488,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Official guests now pay, so the authority loses less ticket income.",
+      "belief_delta": "Previously assumed complimentary entry for official delegations was a minor, untouchable protocol perk; PM Hassan's directive closes a direct ticket-revenue leak during PDTRA's cash crunch.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -6752,6 +7610,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Fewer cheap flights from Europe make longer stays more important than more visitors.",
+      "belief_delta": "Previously assumed European budget-carrier connectivity would rebound automatically once EASA lifted its advisory; Ryanair's full Jordan exit forces Petra to pivot from volume to longer multi-night stays.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -6875,13 +7734,67 @@
   "audit": [],
   "gaps": {
     "org_id": "org:petra",
-    "checked_at": "2026-12-25T21:12:58.031Z",
+    "checked_at": "2026-12-26T13:18:46.475Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
         "severity": "high",
         "entity_id": "tech:ai-based-water-infrastructure-leak-detection-b6b8d99b-3334-4622-a61d-ee5ed6f3118b",
         "message": "High-relevance technology 'tech:ai-based-water-infrastructure-leak-detection-b6b8d99b-3334-4622-a61d-ee5ed6f3118b' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434",
+        "message": "High-relevance technology 'tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def",
+        "message": "High-relevance technology 'tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:cultural-heritage-preservation-platforms-e255ef7a-554a-4413-ac32-c010a24ef9de",
+        "message": "High-relevance technology 'tech:cultural-heritage-preservation-platforms-e255ef7a-554a-4413-ac32-c010a24ef9de' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6",
+        "message": "High-relevance technology 'tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f",
+        "message": "High-relevance technology 'tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca",
+        "message": "High-relevance technology 'tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407",
+        "message": "High-relevance technology 'tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771",
+        "message": "High-relevance technology 'tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+        "message": "High-relevance technology 'tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f' has never been scanned for signals."
       },
       {
         "kind": "stale_measure",
@@ -7011,6 +7924,255 @@
   },
   "edition": "public",
   "research": {
+    "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
+      "level": 8,
+      "explainer": "floating-homes-for-climate-adaptation",
+      "explainer_text": {
+        "headline": "A buoyant base lets the home ride up on a flood that would fill a fixed house.",
+        "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
+      },
+      "description": [
+        "Floating homes represent an emerging strategy for urban adaptation to climate change, specifically addressing rising sea levels and increased flood risks. These structures are anchored but designed to float, allowing them to rise and fall with fluctuating water levels. This design inherently enhances urban resilience and offers a novel model for sustainable living, potentially enabling multifunctional use of waterfront spaces.",
+        "The Netherlands is a pioneer in this field, with projects like Amsterdam's Schoonschip demonstrating the viability of floating communities. These homes are typically constructed using conventional materials like timber and steel, and often integrate energy-efficient technologies such as solar panels and heat pumps. Firms like Waterstudio are actively designing various floating structures, including homes, offices, and schools.",
+        "Despite progress, challenges remain, particularly concerning the integration of infrastructure and the long-term effects of severe weather events. Nevertheless, floating homes align with broader climate adaptation goals and are attracting global interest, suggesting a potential future for urban development in flood-prone regions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1994-09-20",
+          "event": "US patent 5,347,949 'Landlocked floating house' (filed 1993-11-08) describes a factory-built house on piers with a foam float underneath, so it floats in floodwater and is held by telescoping piers.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5347949",
+            "title": "US5347949A - Landlocked floating house"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1998",
+          "event": "Dura Vermeer, Factor Architecten and Boiten began designing floating and amphibious flood-adaptive houses for Maasbommel on the Maas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2004-05-07",
+          "event": "Dura Vermeer's Maasbommel houses were built as full units: wood on a hollow concrete base, tied to mooring posts with sliding rings and flexible utility pipes, so they rise with floodwater. The first residents were about to move in.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.nbcnews.com/id/wbna4852739",
+            "title": "These homes are built for climate change (AP, 2004-05-07)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Maasbommel: 14 floating and 32 amphibious houses completed and occupied beside the Maas as a Dutch government flood-adaptation experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2005",
+          "event": "Maasbommel houses were sold to buyers at about 320,000 euros each with a 15-year guarantee on floating ability.",
+          "confidence": "low",
+          "source": {
+            "url": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/amphibious-housing-in-maasbommel-the-netherlands",
+            "title": "Amphibious housing in Maasbommel, the Netherlands"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Floating ocean cities provide a potential solution to rising sea levels and scarce available land.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-668"
+        },
+        {
+          "year": 2024,
+          "statement": "The Institute for Economics and Peace predicts that by 2050, more than 1 billion people may have to deal with inadequate infrastructure due to sea-level rise.",
+          "verdict": null,
+          "about": {
+            "title": "Floating Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-366"
+        }
+      ]
+    },
+    "tech:emotional-contagion-models-373d8489-7d93-4dc4-b5cb-80ef333b0770": {
+      "level": 4,
+      "explainer": "emotional-contagion-models",
+      "explainer_text": {
+        "headline": "A mood is modelled like an infection that passes from person to person along social ties.",
+        "caption": "Tie strength, intensity and each person's susceptibility shape how far it spreads, so a model can point to where an intervention could dampen it."
+      },
+      "description": [
+        "Emotional contagion models are sophisticated computational systems designed to understand how feelings and moods propagate through groups, akin to infectious diseases. They integrate principles from social psychology, network science, and epidemiology to simulate the transfer of affective states via various communication channels. These models track variables like network structure, individual susceptibility, social tie strength, and emotional intensity, processing data from sensors, social media, and wearables to map the pathways and speed of emotional diffusion.",
+        "The value of these models lies in addressing challenges in managing collective human behavior. They offer a predictive framework for urban planners, event organizers, and public health officials to anticipate and mitigate negative emotional cascades, such as panic in crowds or online outrage. By identifying key influence points, targeted interventions can be implemented to dampen harmful emotional spread or amplify positive sentiment, enabling proactive rather than reactive crisis management.",
+        "Research institutions and technology companies are developing these models for applications like optimizing public space design, detecting toxic content on social media, and monitoring large gatherings for emerging collective anxiety. Some smart city initiatives are incorporating these insights to adjust environmental factors based on sensed collective mood. The trajectory points toward their integration into contexts involving human aggregation, supporting collective emotional well-being."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1895",
+          "event": "Gustave Le Bon published Psychologie des Foules (The Crowd), describing feelings spreading by contagion through crowds.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Crowd:_A_Study_of_the_Popular_Mind",
+            "title": "The Crowd: A Study of the Popular Mind"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2009",
+          "event": "Bosse and colleagues formulated a multi-agent model of emotion contagion spirals inside an ambient agent that monitors and predicts group emotion and proposes support actions to team leaders.",
+          "confidence": "low",
+          "source": {
+            "url": "https://doi.org/10.1007/978-3-642-11161-7_4",
+            "title": "A Multi-agent Model for Emotion Contagion Spirals Integrated within a Supporting Ambient Agent Model (PRIMA 2009)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010-07-07",
+          "event": "Hill, Rand, Nowak and Christakis fitted the SISa epidemic model of emotions to Framingham network data; both contentment and discontent spread through contacts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2992714",
+            "title": "Emotions as infectious diseases in a large social network: the SISa model"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2011-05",
+          "event": "ESCAPES, a multiagent evacuation simulator with emotional contagion between agents, was built and run on a model of an airport terminal; it reproduced known evacuation phenomena.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.huji.ac.il/~jeff/aamas11/papers/D3_G57.pdf",
+            "title": "ESCAPES - Evacuation Simulation with Children, Authorities, Parents, Emotions, and Social comparison (AAMAS 2011)"
+          }
+        }
+      ]
+    },
+    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
+      "level": 7,
+      "explainer": "multimodal-emotion-ai",
+      "explainer_text": {
+        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
+        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
+      },
+      "description": [
+        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
+        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
+        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
+            "title": "Albert Mehrabian"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1995",
+          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
+            "title": "TR#321: Affective Computing"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1998-04",
+          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/2861469.htm",
+            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2005",
+          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
+          "confidence": "low",
+          "source": {
+            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
+            "title": "Multimodal Affect Recognition in Learning Environments"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2009",
+          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
+          "confidence": "high",
+          "source": {
+            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
+            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2019-01",
+          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
+            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
+        },
+        {
+          "year": 2022,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
+        },
+        {
+          "year": 2023,
+          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Simulating Empathy and Emotion",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
+        }
+      ]
+    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -7072,6 +8234,41 @@
           "source": {
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
+          }
+        }
+      ]
+    },
+    "tech:regenerative-tourism-marketplaces-8abc5397-e6e3-42ed-a60b-f58867789b0a": {
+      "level": 7,
+      "explainer": "regenerative-tourism-marketplaces",
+      "explainer_text": {
+        "headline": "Each booking sends a share of the platform's fee to restoration automatically.",
+        "caption": "Travellers support conservation by booking verified, community-owned experiences, with no separate donation to arrange."
+      },
+      "description": [
+        "Regenerative tourism marketplaces are booking platforms that prioritize verified community-owned and low-impact travel experiences. They use algorithmic curation and verification frameworks to connect travelers with accommodations, tours, and activities meeting strict sustainability and community ownership criteria. The technical architecture integrates impact measurement systems tracking local employment, carbon footprints, and financial flows to community stakeholders, often using blockchain or third-party certification APIs for verification. Revenue models automatically allocate transaction fee percentages to specific restoration initiatives.",
+        "These platforms address the paradox of tourism's economic benefits versus its environmental and cultural degradation. By shifting market share from extractive models to locally-owned businesses and community-managed experiences, they create economic incentives aligned with community well-being. Integrated funding mechanisms provide predictable revenue for long-term stewardship projects, solving the coordination problem of individual traveler support for conservation.",
+        "Several platforms are now in active commercial operation, particularly in regions facing overtourism. Early data indicates traveler willingness to pay premiums for transparent impact information. Applications range from funding mangrove restoration to supporting traditional craft apprenticeships. This model aligns with growing consumer expectations for corporate responsibility and offers a scalable infrastructure for transforming tourism into a tool for ecological and cultural renewal."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2016",
+          "event": "Fairbnb.coop began as a movement in Venice and Amsterdam to build a fair, community-oriented alternative to Airbnb, with part of the fee going to local social projects.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://widget.goteo.org/invest/fairbnbcoop",
+            "title": "Fairbnb.coop crowdfunding page (Goteo)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-11",
+          "event": "Fairbnb.coop launched its reservations system in five pilot cities (Valencia, Barcelona, Amsterdam, Bologna, Venice), with 50% of its commission going to social projects chosen by local residents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://shorttermrentalz.com/news/fairbnb-coop-reservation-system/",
+            "title": "Fairbnb.coop launches reservation system"
           }
         }
       ]
@@ -7262,6 +8459,287 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
+    "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
+      "level": 8,
+      "explainer": "smart-city-infrastructure-networks",
+      "explainer_text": {
+        "headline": "A shared network lets separate city systems respond to an emergency together.",
+        "caption": "City management can move from reacting toward predicting problems, though widespread adoption is still developing."
+      },
+      "description": [
+        "Smart City Infrastructure Networks create a unified digital fabric for urban systems, enabling real-time communication and coordination across traffic, utilities, and public services. This contrasts with traditional siloed operations, allowing for integrated management of city functions. The underlying technology combines fiber optics, cellular networks (4G/5G), and IoT protocols, often utilizing edge computing for local data processing. Standardized protocols and open APIs facilitate interoperability between diverse systems.",
+        "The primary benefit is overcoming the inefficiencies of fragmented urban management. By enabling data flow between systems, these networks allow for dynamic responses to incidents, such as rerouting traffic and public transport during an emergency. This shifts urban management from reactive to predictive, using data to anticipate and mitigate issues before they escalate.",
+        "Early implementations in cities like Barcelona demonstrate the practical application of these networks, connecting numerous devices for smart parking, adaptive lighting, and environmental monitoring. While these systems are moving beyond pilot stages into operational infrastructure, widespread adoption is still developing. The networks are essential for urban digitalization and sustainability goals, supporting applications from autonomous vehicle coordination to crowd management."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1999-08",
+          "event": "Digital City Kyoto Experiment Forum formed by universities, local government and companies. Demonstration experiments began that combined real-time sensor data (bus positions from over 300 sensors on 600+ buses, traffic, weather, fire station video) in one city information layer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_City_Kyoto",
+            "title": "Digital City Kyoto"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010-12",
+          "event": "Rio Operations Center inaugurated: the City of Rio de Janeiro, with IBM, runs one control room that integrates data and monitoring of about 30 city and state agencies and utilities, staffed around the clock.",
+          "confidence": "high",
+          "source": {
+            "url": "https://archive.epa.gov/international/jius/web/html/rio_operations_center.html",
+            "title": "Catalyzing Investment in Urban Sustainability: Rio Operations Center"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-06-06",
+          "event": "IBM released the Intelligent Operations Center for Smarter Cities as a product that gives a unified real-time view across city departments and agencies. Pricing depends on integration scope and city size.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/infrastructure/2011/06/ibm-puts-its-smart-city-technology-in-one-package/282820",
+            "title": "IBM puts its 'smart city' technology in one package"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Smart infrastructure becomes mainstream from 2025 onward (open-ended band)",
+          "verdict": null,
+          "about": {
+            "title": "Smart infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
+        }
+      ]
+    },
+    "tech:industrial-metaverse-a687352e-6fbe-44a4-9bb5-5c0726ee7e95": {
+      "level": 8,
+      "explainer": "industrial-metaverse",
+      "explainer_text": {
+        "headline": "Live factory data keeps a 3D twin in step, so changes can be tested in software first.",
+        "caption": "Teams can iterate layouts and test automated processes virtually, without halting production."
+      },
+      "description": [
+        "The Industrial Metaverse is a set of persistent digital twins of factories and infrastructure, and it converges these twins with AR, VR and spatial computing interfaces. Platforms build the twins from CAD, PLM and IIoT sensor data and render them as interactive 3D representations of factories, refineries and warehouses. Real-time data streams from sensors, PLCs and industrial IoT, together with simulation and cloud infrastructure, keep virtual and physical assets synchronized. Unlike traditional dashboards, these twins let users step inside and interact with virtual factories. Multiple users can inhabit the shared 3D environment simultaneously from anywhere in the world. VR provides fully immersive environments for design review and simulation. Unlike consumer metaverse platforms, industrial implementations prioritize precision, real-time data and operations over social interaction.",
+        "The industrial sector faces pressure to reduce downtime, optimize energy use and speed innovation while managing distributed workforces and global supply chains. Engineers can gather in a shared virtual space to examine components and run what-if scenarios that are costly on physical equipment. Physics-accurate simulations generate synthetic training data for ML, including rare failure modes. Virtual commissioning lets engineers test robot sequences, conveyors and automated processes in software before installation. Geographically dispersed teams walk through full-scale virtual factories, find design conflicts before construction and iterate layouts without halting production. The approach aligns with Industry 4.0 and digital transformation, cyber-physical integration and data-driven decisions.",
+        "As of October 2025, persistent 3D twins of factories support real-time monitoring and control and remote collaboration. In October 2025, manufacturers were exploring these platforms for remote maintenance support with shared immersive views. Specialists guide on-site technicians through overlaid instructions, and technicians access real-time diagnostics, exploded-view diagrams and remote expert guidance projected onto equipment. Assembly workers use AR headsets for step-by-step instructions, which reduces errors and speeds onboarding. 5G and edge computing make the Industrial Metaverse more responsive and better able to support real-time decisions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991-10-01",
+          "event": "David Gelernter published Mirror Worlds, which described a software model of a real institution that a computer keeps as a moving, true-to-life image of it from live data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
+            "title": "Mirror Worlds by David Gelernter (review)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Michael Grieves presented the three-part model of a real space, a virtual space and the data link between them as the conceptual ideal for product lifecycle management in manufacturing, the model later named the digital twin.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2017-06-08",
+          "event": "TalTech and CNR-STIIMA researchers published a VR simulation of a robotics cell driven by factory telemetry, the first step of their synchronized VR digital twin of a real industrial robot cell.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ws.lib.ttu.ee/publikatsioonid/en/Publ/Register/Item/415899",
+            "title": "Exploiting factory telemetry to support virtual reality simulation in robotics cell"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2019-05-10",
+          "event": "Vladimir Kuts (TalTech) reported a lab digital twin of a Motoman GP8 robot cell in a game engine with dual-way synchronization over an IIoT middle layer, VR control of the real robot and multi-user avatars, tested between Tallinn and Bari.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://digikogu.taltech.ee/en/Download/6a18a2d6-d9f3-4645-8a9c-d6928da08a6a",
+            "title": "Novel Digital Twin Development Methodology for the Robot Cell Connectivity in a Smart Industry Environment (doctoral thesis)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-04-12",
+          "event": "At GTC, NVIDIA and BMW Group showed an end-to-end digital twin of an entire BMW factory in Omniverse, a shared real-time virtual factory that planners in different sites can enter together.",
+          "confidence": "high",
+          "source": {
+            "url": "https://nvidianews.nvidia.com/news/nvidia-launches-omniverse-design-collaboration-and-simulation-platform-for-enterprises",
+            "title": "NVIDIA Launches Omniverse Design Collaboration and Simulation Platform for Enterprises"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-11-16",
+          "event": "BMW Group presented at NVIDIA GTC (November 2021) its Regensburg plant running a fully functioning, real-time digital twin in Omniverse, used by planners to test changes before they go live in production.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://venturebeat.com/business/bmw-uses-nvidias-omniverse-to-build-state-of-the-art-factories",
+            "title": "BMW uses Nvidia's Omniverse to build state-of-the-art factories"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-11-09",
+          "event": "NVIDIA moved Omniverse Enterprise, its multi-user 3D design collaboration and digital twin platform, to general availability as a paid subscription with enterprise support.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blogs.nvidia.com/blog/2021/11/09/expanded-omniverse-ecosystem",
+            "title": "NVIDIA Opens New Portals Into Virtual Worlds With Expanded Omniverse Ecosystem and Capabilities"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Technologies such as augmented and virtual reality are transforming the metaverse from specialized tech to enterprise tool—potentially paving the way to new business models.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Metaverse and immersive internet (AR/VR)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2023-001"
+        },
+        {
+          "year": 2023,
+          "statement": "Augmented and virtual reality for consumer applications have garnered a lot of attention, but these technologies are making their biggest impact in industrial settings.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Spatial computing and the industrial metaverse",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2024-001"
+        }
+      ]
+    },
+    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
+      "level": 8,
+      "explainer": "network-digital-twin",
+      "explainer_text": {
+        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
+        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
+      },
+      "description": [
+        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
+        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
+        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2019-06-30",
+          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1907.01523v1",
+            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
+            "title": "Enabling new data-driven 5G services through a digital network twin"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-05-15",
+          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
+            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-11-10",
+          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
+            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     },
@@ -7642,6 +9120,65 @@
             "title": "New MIT web site encourages neighborliness"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "What are the next generation of tools and platforms that are built to serve consumers, community builders, and creators in the post-Covid, hybrid world?",
+          "verdict": "faded",
+          "about": {
+            "title": "Online third places (community platforms)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-004"
+        }
+      ]
+    },
+    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
+      "level": 7,
+      "explainer": "digital-destination-twins",
+      "explainer_text": {
+        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
+        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+      },
+      "description": [
+        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
+        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
+        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2021",
+          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2502.00002v1",
+            "title": "Digital twins in tourism: a systematic literature review"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-03-07",
+          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
+            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        }
       ]
     },
     "tech:ai-based-water-infrastructure-leak-detection-b6b8d99b-3334-4622-a61d-ee5ed6f3118b": {
@@ -7676,6 +9213,327 @@
             "url": "https://www.takadu.com/news-and-updates/hagihon-and-takadu-renew-contract-for-another-three-years/",
             "title": "Hagihon and TaKaDu Renew Contract for Another Three Years"
           }
+        }
+      ]
+    },
+    "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
+      "level": 9,
+      "explainer": "biometric-digital-national-identity-systems",
+      "explainer_text": {
+        "headline": "A biometric enrolment becomes one national ID that many services can build on.",
+        "caption": "Nigeria's system passed 100 million enrolments by July 2026, while the linking of services to national IDs is still under way."
+      },
+      "description": [
+        "As of late 2026, Nigeria, Ghana, and Kenya are actively deploying national biometric identity systems. Nigeria's National Identification Number (NIN) system, managed by the NIMC, has surpassed 100 million enrollments as of July 2026. Ghana's national ID program, the Ghana Card, is a biometric system operational by December 2026. Kenya's Maisha Namba, which reportedly replaced the Huduma Namba, is also a key digital ID initiative, having been extended to children aged 7 to 17 in June 2026.",
+        "These national identity systems are establishing a foundational digital identity layer. This layer is crucial for enabling access to a range of essential services, including financial inclusion, government welfare programs, SIM card registration, and various other digital services. The significant enrollment figures, particularly in Nigeria, demonstrate the scale at which these foundational identity infrastructures are being built.",
+        "The adoption and expansion of these systems highlight a growing trend in public sector technology adoption for identity management. While enrollment numbers are substantial, the full integration and universal accessibility of all potential services remain ongoing processes. The systems in Nigeria, Ghana, and Kenya represent functional prototypes within their operational national environments."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1988",
+          "event": "Botswana inaugurated an automated fingerprint identification system (AFIS) for the Omang national ID cards to preclude duplicate registrations.",
+          "confidence": "low",
+          "source": {
+            "url": "https://apc.org/node/40247",
+            "title": "APC article on Botswana national ID (Omang)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1998-07",
+          "event": "Botswana's New Omang national ID system with AFIS went live. Face Technologies won the contract, with Sagem AFIS software. Cards carried photo and thumbprint, and over 450,000 were completed by July 1999.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://itweb.co.za/article/botswana-id-cards-take-on-a-new-face/KBpdg7pPrW97LEew",
+            "title": "Botswana ID cards take on a new face"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-07",
+          "event": "Nigeria's NIMC reported more than 136 million Nigerians and legal residents enrolled in the National Identity Database. Ghana, Kenya, South Africa and Botswana also run biometric national IDs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://idtechwire.com/nigeria-intensifies-national-digital-id-enrolment-under-new-nimc-act/",
+            "title": "Nigeria intensifies national digital ID enrolment under new NIMC act"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its private sector partners.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-290"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its privatesector partners.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-491"
+        }
+      ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "level": 7,
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      },
+      "description": [
+        "Climate-adaptive infrastructure integrates passive radiative-cooling coatings, phase-change materials, and reflective membranes to reduce building and street temperatures by up to 10°C without energy input. For flood resilience, porous pavements, bioswales, and smart stormwater tunnels manage heavy rainfall, while modular floating structures and amphibious foundations offer solutions for coastal areas facing sea-level rise. Embedded sensors monitor infrastructure like bridges and levees for thermal expansion and scour, enabling predictive maintenance.",
+        "Cities are piloting white roofs and heat-resilient transit shelters, while developers in flood-prone regions are constructing floating schools and logistics hubs. Industrial facilities are adopting passive cooling for warehouses and data centers to lower peak loads and meet net-zero targets. Infrastructure investment models are increasingly incorporating resilience metrics, favoring retrofits that extend asset lifespan under extreme weather conditions.",
+        "While specific components have reached TRL 6-8, widespread adoption is hindered by the need for updated codes and financing mechanisms. Insurers are beginning to offer discounts for adaptive features, and regulatory bodies are revising design standards. As climate-related losses mount, climate-adaptive infrastructure is expected to transition from pilot projects to mandated solutions, significantly influencing urban planning and civil engineering practices."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1967",
+          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
+            "title": "Passive daytime radiative cooling"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1967-03-21",
+          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US3310102A/en",
+            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1972",
+          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
+            "title": "Investigation of porous pavements for urban runoff control"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1980-11",
+          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6541558",
+            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12",
+          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Hybrid Urban Systems",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
+    "tech:crowd-affect-management-platforms-56daadfa-a2fb-457e-b56d-3f3daa979def": {
+      "level": 7,
+      "explainer": "crowd-affect-management-platforms",
+      "explainer_text": {
+        "headline": "A model treats the mood of a crowd as a measurable variable that operators can act on in real time.",
+        "caption": "Operators can adjust lighting, sound or air handling as tension rises, though how well this works is still under study."
+      },
+      "description": [
+        "These integrated systems monitor and influence the emotional states of large groups in real time. They combine computer vision, acoustic sensors, and natural language processing to analyze data streams, feeding into machine learning models that assess collective mood and stress. Unlike traditional crowd management, these platforms address the psychological dimension of mass gatherings, treating emotional contagion as a quantifiable variable.",
+        "The core challenge is managing crowd unpredictability in high-stakes environments. By identifying early indicators of rising tension, such as social media sentiment or anxious facial expressions, operators can intervene. Countermeasures include adjusting environmental factors like lighting, ambient sound, or HVAC systems to influence group behavior. Early implementations have appeared in transportation hubs and entertainment venues.",
+        "While research suggests subtle atmospheric adjustments can influence group behavior, the effectiveness of automated affect modulation is under study. The technology reflects trends toward predictive public safety and experience optimization, but raises ethical questions about consent and psychological autonomy, which will likely shape future regulation."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1895",
+          "event": "Gustave Le Bon published Psychologie des foules (The Crowd), describing the spread of emotion through crowds. It states the principle only and has no application.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Crowd:_A_Study_of_the_Popular_Mind",
+            "title": "The Crowd: A Study of the Popular Mind"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2015-02-04",
+          "event": "StubHub (later eBay) filed a US patent on crowd sentiment detection. Audio sensors, cameras and wearables at a venue feed a sentiment score. It proposes uses such as inventory and attendance estimates, and no intervention on the crowd.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US10122483",
+            "title": "US10122483B2 - Crowd sentiment detection and analysis"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023",
+          "event": "Sydney Olympic Park Authority and Transport for NSW piloted AI crowd mood and movement prediction from CCTV, weather and social media (vendor DCM). Used at Laneway, Big Bash and the Eras Tour (2024). Operators act on alerts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sopa.nsw.gov.au/news/new-technology-for-major-events",
+            "title": "New AI technology for major events"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2013,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-010"
+        },
+        {
+          "year": 2014,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2014-014"
+        },
+        {
+          "year": 2015,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2015-012"
+        },
+        {
+          "year": 2016,
+          "statement": "Affective Computing: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2016-017"
+        },
+        {
+          "year": 2019,
+          "statement": "Emotion AI: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-012"
+        },
+        {
+          "year": 2020,
+          "statement": "In the coming months, more companies will ramp up their responses to a growing yet largely unmet demand for technology to better understand humans and to respond to us more appropriately.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-004"
+        },
+        {
+          "year": 2020,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology and cognitive science.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-098"
+        },
+        {
+          "year": 2021,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-109"
+        },
+        {
+          "year": 2022,
+          "statement": "During the next decade, affective computing will continue to morph and grow as innovators train machines, through next-generation deep learning techniques, to both recognize and emulate human traits",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-008"
+        },
+        {
+          "year": 2022,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-115"
         }
       ]
     },
@@ -7754,37 +9612,92 @@
         }
       ]
     },
-    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
-      "level": 7,
-      "explainer": "digital-destination-twins",
+    "tech:cultural-heritage-preservation-platforms-e255ef7a-554a-4413-ac32-c010a24ef9de": {
+      "level": 6,
+      "explainer": "cultural-heritage-preservation-platforms",
       "explainer_text": {
-        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
-        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+        "headline": "A digital archive records a living practice, links it to its place and lets the community manage it.",
+        "caption": "Researchers, travelers and tourism operators can draw on authenticated content, with a route to sharing revenue with the community."
       },
       "description": [
-        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
-        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
-        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
+        "These platforms integrate digital technologies like photogrammetry, audio-visual recording, and knowledge management to document and protect intangible cultural heritage threatened by globalization. They utilize cloud architectures for distributed access and employ machine learning for language analysis and spatial mapping to connect practices with locations. Prioritizing long-term digital preservation ensures future accessibility.",
+        "The tourism industry can leverage these platforms to balance economic development with authentic cultural representation. By enabling communities to manage digital repositories, these systems facilitate equitable revenue sharing and provide authenticated cultural content for tourism operators, researchers, and travelers. This fosters differentiation through documented authenticity, enhances visitor understanding, and supports cultural continuity by engaging younger generations through digital media.",
+        "Early implementations in indigenous communities and remote destinations show success in language preservation and heritage tourism pilots. Travelers increasingly value access to authenticated narratives and support preservation efforts. The platforms enable new tourism products like virtual orientations and AR overlays, aligning with trends in experiential and conscious tourism while promoting mutually beneficial cultural exchanges."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "2021",
-          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
+          "level": 4,
+          "reached_on": "1989",
+          "event": "Cambridge built an experimental videodisc on the Naga peoples. It links about 9,000 stills, 150 film sequences and 72 minutes of sound to a textual database. The 1989 article reports the finished disc.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/html/2502.00002v1",
-            "title": "Digital twins in tourism: a systematic literature review"
+            "url": "https://alanmacfarlane.com/FILES/Videodisc.htm",
+            "title": "Journal of Educational Television, Vol. 15, No. 3, 1989 (Cambridge Experimental Videodisc Project)"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2024-03-07",
-          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "level": 6,
+          "reached_on": "1995",
+          "event": "Ara Irititja, a community-controlled digital archive of the Pitjantjatjara Council for Anangu, ran as a LAN-based system built for their cultural protocols (project began 1994).",
           "confidence": "medium",
           "source": {
-            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
-            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+            "url": "https://irititja.com/archive/the-software/",
+            "title": "Ara Irititja: the software"
+          }
+        }
+      ]
+    },
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
+      "explainer_text": {
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+      },
+      "description": [
+        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
+        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
+        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
           }
         }
       ],
@@ -7795,9 +9708,380 @@
           "verdict": "faded",
           "about": {
             "title": "City-Scale Digital Twins",
-            "relation": "narrower"
+            "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6": {
+      "level": 9,
+      "explainer": "field-iot-sensor-networks",
+      "explainer_text": {
+        "headline": "Sensors across the farm report continuously, replacing occasional samples taken by hand.",
+        "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
+      },
+      "description": [
+        "Wireless sensor networks continuously monitor soil, weather, and equipment across farms, offering a fundamental shift from manual sampling to automated, granular data collection. These systems deploy low-power sensors across fields and facilities, transmitting data via protocols like LoRaWAN or NB-IoT. Advanced nodes may include edge computing for immediate alerts.",
+        "Addressing agricultural variability, these networks enable precision agriculture by providing real-time insights into conditions, allowing tailored interventions that reduce input costs and improve yields. Predictive maintenance for farm machinery is also enabled through equipment monitoring.",
+        "Commercial deployments are growing, particularly for high-value crops, with reported water and fertilizer savings. Costs are declining, making them accessible to mid-sized operations. Future integration with AI and weather services positions these networks as a foundational data layer for automated, climate-resilient agriculture."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980-12-30",
+          "event": "Michael Hirsch (Energy Management Corporation) filed a patent for an irrigation control system. Soil sensor stations in each field measure soil moisture at several depths and report by radio to a central computer, together with weather-station data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4396149A/en",
+            "title": "US4396149A - Irrigation control system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1999",
+          "event": "NASA JPL (Kevin Delin, Shannon Jackson) built a Sensor Web pod in the lab: radio transmitter and receiver, microcontroller, lithium battery and sensors, about 50 g and under $50 in parts. The pod was built to show that the Sensor Web concept works.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mdpi.com/1424-8220/2/7/270/htm",
+            "title": "The Sensor Web: A Macro-Instrument for Coordinated Sensing (Sensors, 2002)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2000-06",
+          "event": "JPL began testing wireless Sensor Web pods in a greenhouse at the Huntington Botanical Gardens. The pods measure temperature, humidity, soil moisture and light, and pass data between pods to the Internet.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.jpl.nasa.gov/news/back-to-the-garden-nasa-goes-from-plants-to-planets/",
+            "title": "Back to the Garden: NASA Goes from Plants to Planets"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2003-05",
+          "event": "Intel Research ran a TinyOS/TinyDB wireless sensor network that monitored grape micro-climates in a working Oregon vineyard (owner named in the report). It guided irrigation and frost decisions.",
+          "confidence": "low",
+          "source": {
+            "url": "https://hardware.slashdot.org/story/03/05/22/126259/wireless-wine-monitoring",
+            "title": "Wireless Wine Monitoring (Slashdot, linking a Globe and Mail report)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2004-07",
+          "event": "Accenture trialled a wireless mesh sensor network at Pickberry Vineyards, Sonoma. Sensors measured soil moisture, leaf moisture and air temperature, and data went by cellular link to a server.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://we-make-money-not-art.com/wifi_in_the_vineyards/",
+            "title": "Wifi in the vineyards"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-04",
+          "event": "Crossbow Technology began shipping the eKo Pro Series, a solar-powered, self-configuring wireless mesh crop-monitoring system. The starter kit has a gateway, three nodes, six soil moisture and temperature sensors and a web application.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newatlas.com/eko-pro-series-wireless-crop-monitoring/8764",
+            "title": "Good Thinking (eKo Pro Series announcement, 2008-02-12)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024",
+          "event": "Several suppliers sell wireless soil-moisture sensor systems. A University of Arizona Extension analysis compares nine products from several vendors and seven service providers, mostly over LoRaWAN or other wireless links.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.extension.arizona.edu/publication/guidance-soil-moisture-sensor-selection-market-analysis-and-decision-making-strategies",
+            "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
+      ]
+    },
+    "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
+      "level": 7,
+      "explainer": "machine-learning-weather-forecasting",
+      "explainer_text": {
+        "headline": "A model that learned from past weather makes the forecast, instead of solving physics equations.",
+        "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
+      },
+      "description": [
+        "Machine learning weather forecasting uses AI models trained on historical weather data, satellite imagery, radar data and atmospheric measurements. These systems learn patterns directly from data rather than solving physics equations, as numerical weather prediction does. The models process data from satellites, weather stations and IoT devices. They integrate and analyse diverse datasets rapidly, combining real-time observations with historical patterns. They can also identify relationships that physical models might miss.",
+        "Machine learning forecasts are produced much faster than those of traditional models. This addresses the computational intensity of traditional forecasting. Forecasts from these models are faster and often more accurate than physics-based methods. Machine learning forecasting can also improve the prediction of severe weather and extreme events. Applications include urban planning, agriculture, disaster preparedness and renewable energy forecasting.",
+        "As of December 2025, the technology is at TRL 7 and is deployed by major weather services. Google (GraphCast), NVIDIA and weather services are developing machine learning forecasting systems. Studies in 2025 showed competitive or superior performance to traditional models for certain applications. Challenges remain: explainability, rare extreme events with limited training data, integration with traditional systems, and reliability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1969",
+          "event": "Edward Lorenz introduced analog forecasting: the time evolution of the atmosphere is predicted from matching states in a historical record of data. This is the first statement of the principle of forecasting the weather from past data instead of from physics equations.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ar5iv.arxiv.org/html/1412.3831",
+            "title": "Analog Forecasting with Dynamics-Adapted Kernels"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2018-10",
+          "event": "Dueben and Bauer (ECMWF) published a toy neural-network global weather model, identifying design choices for ML weather forecast systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://gmd.copernicus.org/articles/11/3999/2018/gmd-11-3999-2018.html",
+            "title": "Challenges and design choices for global weather and climate models based on machine learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2022-02-22",
+          "event": "NVIDIA, Caltech and partners posted FourCastNet, a global 0.25° ML weather model tested against ECMWF IFS forecasts. It matches IFS accuracy at short lead times and is orders of magnitude faster.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2202.11214v1",
+            "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-07-19",
+          "event": "ECMWF scientists ran Pangu-Weather from the same initial conditions as the IFS and compared the two in an operational-like setting, verified against operational analysis and observations. They found comparable skill.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2307.10128",
+            "title": "The rise of data-driven weather forecasting"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-09-06",
+          "event": "ECMWF began running three complete ML global forecast systems (FourCastNet, Pangu-Weather, GraphCast) every day from its own initial conditions. It published the 10-day forecasts and verification charts on its public charts pages and released the ai-models plugins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ecmwf.int/node/28858",
+            "title": "How AI models are transforming weather forecasting: a showcase of data-driven systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-02",
+          "event": "ECMWF ran its AIFS in experimental real-time mode, with output openly available to Member States and the public. Archive data exist from February 2024.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ecmwf.int/en/forecasts/dataset/aifs-machine-learning-data",
+            "title": "AIFS machine learning data"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Big data and artificial intelligence are producing ultra-accurate forecasts that will make it feasible to integrate much more renewable energy into the grid.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Wind and Solar Power",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-010"
+        }
+      ]
+    },
+    "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
+      "level": 8,
+      "explainer": "mobility-as-a-service-superapps",
+      "explainer_text": {
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
+      },
+      "description": [
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-05",
+          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
+          "confidence": "low",
+          "source": {
+            "url": "https://smartcity.wien.gv.at/en/smile-2",
+            "title": "SMILE"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
         }
       ]
     },
@@ -7865,6 +10149,513 @@
           }
         }
       ]
+    },
+    "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631": {
+      "level": 7,
+      "explainer": "autonomous-field-robotics",
+      "explainer_text": {
+        "headline": "A field robot reads each plant and acts only on the one that needs it.",
+        "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
+      },
+      "description": [
+        "Fleets of lightweight, multi-agent robots navigate fields with high precision, utilizing sensors like multispectral cameras and LIDAR. AI vision models enable them to identify weeds, assess plant health, and perform targeted actions such as micro-fertigation or mechanical harvesting with centimeter accuracy. These platforms are often solar-assisted or battery-swappable, minimizing soil compaction and allowing for continuous, 24/7 operation. Task coordination occurs over mesh networks, enabling efficient swarm behavior.",
+        "The deployment of these robotic swarms enables new agricultural practices. Farmers can precisely spot-treat weeds, apply nutrients on a per-plant basis, and harvest delicate crops with reduced damage. Companies are reporting significant reductions in herbicide use and labor hours, alongside enhanced in-season data collection for field digital twins. Key challenges include ruggedizing sensors for harsh environments, ensuring cybersecurity for fleet operations, and developing accessible financing models for smaller farms.",
+        "Future developments aim to integrate soil-health sensors and variable-depth implements, allowing robots to autonomously close the sensing-to-actuation loop. If these challenges are met, autonomous field robotics could become standard equipment for efficient, labor-light agriculture."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1981-11-20",
+          "event": "Timothy Pryor filed a patent for 'Robot tractors'. Cameras and a microcomputer guide farm machinery along crop rows with no operator, and a remote monitor tracks the tractor. The patent also claims automatic picking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4482960A/en",
+            "title": "US4482960A - Robot tractors"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1991-06",
+          "event": "A University of California team (Slaughter et al.) field-tested a robotic cultivator. Camera-based pattern recognition found the plant-row centerline and positioned the tools. Both methods worked in real field conditions at 3 to 5 times normal speed.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US5442552",
+            "title": "US5442552A - Robotic cultivator"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Silsoe Research Institute publicly demonstrated a vision-guided autonomous vehicle spot-spraying cauliflower plants at Wrest Park.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://silsoeresearch.org.uk/plant-husbandry/nick-tillett.html",
+            "title": "Nick Tillett – Plant Husbandry"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Robotic farm swarms are generally available around 2027",
+          "verdict": null,
+          "about": {
+            "title": "Robotic farm swarms",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-037"
+        },
+        {
+          "year": 2014,
+          "statement": "Products and services using Agricultural robots are generally available around 2021",
+          "verdict": "hit",
+          "about": {
+            "title": "Agricultural robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+        }
+      ]
+    },
+    "tech:mobility-as-a-service-f23c10b7-de29-46a6-9866-f300e78b72be": {
+      "level": 8,
+      "explainer": "mobility-as-a-service-superapps",
+      "explainer_text": {
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
+      },
+      "description": [
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-05",
+          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
+          "confidence": "low",
+          "source": {
+            "url": "https://smartcity.wien.gv.at/en/smile-2",
+            "title": "SMILE"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
+        }
+      ]
+    },
+    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
+    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
+    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
+    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
+      "level": 7,
+      "explainer": "photogrammetry-capture-rigs",
+      "explainer_text": {
+        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
+        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
+      },
+      "description": [
+        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
+        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
+        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1864-08-09",
+          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
+          "confidence": "low",
+          "source": {
+            "url": "https://historyofinformation.com/detail.php?id=3876",
+            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-06",
+          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
+            "title": "Virtualized Reality: Concepts and Early Results"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history: 3D Dome"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-04",
+          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.fxguide.com/?p=185219",
+            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017",
+          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
+            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
+          }
+        }
+      ]
+    },
+    "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
+      "level": 9,
+      "explainer": "lidar",
+      "explainer_text": {
+        "headline": "LiDAR times a laser pulse out and back, and turns each echo into a measured point.",
+        "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
+      },
+      "description": [
+        "LiDAR (Light Detection and Ranging) measures the travel time or phase shift of reflected laser light to build real-time, high-resolution three-dimensional maps of objects and terrain. Architectures span spinning mechanical units, MEMS mirrors, optical phased arrays, and coherent FMCW systems that also measure target velocity.",
+        "Used across autonomous vehicles, aerial forestry and topographic mapping, urban digital twins, archaeology, and consumer smartphones, LiDAR has fallen sharply in size and cost through silicon integration. Remaining trade-offs involve weather attenuation, eye-safe power limits, and competition from camera-only vision stacks."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1930",
+          "event": "E. H. Synge proposes probing the upper atmosphere with a powerful searchlight beam and measuring the scattered light, the origin of the lidar idea.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Atmospheric_lidar",
+            "title": "Atmospheric lidar"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1961",
+          "event": "Hughes Aircraft builds Colidar (coherent light detecting and ranging), the first lidar-like laser ranging system, for satellite tracking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Lidar",
+            "title": "Lidar"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1964-10-31",
+          "event": "NASA Goddard laser tracks Explorer 22 on the night of 31 October 1964, the first laser tracking of a satellite, with about 3 m range accuracy.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.nasa.gov/history/how-satellite-laser-ranging-got-its-start-50-years-ago/",
+            "title": "How Satellite Laser Ranging Got Its Start 50 Years Ago"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1971",
+          "event": "Apollo 15 flies a laser altimeter in lunar orbit; it measures slant range to the Moon's surface to +/-2 m during the mission.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://klabs.org/images/lola/apollo/apollo_15_laser_altimeter.htm",
+            "title": "Apollo 15 Laser Altimeter"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1985",
+          "event": "Optech delivers the Larsen-500 airborne scanning bathymetric lidar to the Canadian Hydrographic Service; the service later published the first chart based on lidar bathymetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/when-lasers-took-to-the-air-to-measure-the-earth",
+            "title": "When Lasers Took to the Air to Measure the Earth"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024",
+          "event": "Over 1.6 million automotive lidar units shipped in 2024 by several suppliers, alongside long-established airborne and terrestrial survey lidar from other makers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.edge-ai-vision.com/2025/06/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/",
+            "title": "China Takes the Lead in Automotive LiDAR"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "LIDAR - Light Detection and Ranging reaches widespread global use around 2026",
+          "verdict": null,
+          "about": {
+            "title": "LIDAR - Light Detection and Ranging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-113"
+        }
+      ]
+    },
+    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
+      "level": 9,
+      "explainer": "hyperspectral-imaging",
+      "explainer_text": {
+        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
+        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
+      },
+      "description": [
+        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
+        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19860002151",
+            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1984-11",
+          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
+            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984-03",
+          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19850011186",
+            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1987",
+          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
+            "title": "Airborne Visible/Infrared Imaging Spectrometer"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989",
+          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.itres.com/?p=10001",
+            "title": "ITRES company history"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
+            "title": "Hyperspectral Imaging Market"
+          }
+        }
+      ]
+    },
+    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
+      "level": 9,
+      "explainer": "volumetric-capture-studios",
+      "explainer_text": {
+        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
+        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
+      },
+      "description": [
+        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
+        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
+        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018",
+          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-10-31",
+          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
+            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
+        },
+        {
+          "year": 2022,
+          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
+        },
+        {
+          "year": 2023,
+          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
+        },
+        {
+          "year": 2024,
+          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
+          "verdict": null,
+          "about": {
+            "title": "The Holographic Live Performance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
+        }
+      ]
     }
-  }
+  },
+  "compare_family": "Places with limits",
+  "compare_peers": [
+    {
+      "slug": "italy-venice",
+      "name": "City of Venice & Venetian Lagoon",
+      "country": "Italy",
+      "href": "/compare/jordan-petra/italy-venice",
+      "brief_href": "/compare/jordan-petra/italy-venice/brief"
+    },
+    {
+      "slug": "spain-barcelona",
+      "name": "City of Barcelona",
+      "country": "Spain",
+      "href": "/compare/jordan-petra/spain-barcelona",
+      "brief_href": "/compare/jordan-petra/spain-barcelona/brief"
+    },
+    {
+      "slug": "japan-kyoto",
+      "name": "City of Kyoto",
+      "country": "Japan",
+      "href": "/compare/jordan-petra/japan-kyoto",
+      "brief_href": "/compare/jordan-petra/japan-kyoto/brief"
+    },
+    {
+      "slug": "saudi-red-sea",
+      "name": "Red Sea Global: The Red Sea and AMAALA",
+      "country": "Saudi Arabia",
+      "href": "/compare/jordan-petra/saudi-red-sea",
+      "brief_href": "/compare/jordan-petra/saudi-red-sea/brief"
+    },
+    {
+      "slug": "peru-machu-picchu",
+      "name": "Historic Sanctuary of Machu Picchu",
+      "country": "Peru",
+      "href": "/compare/jordan-petra/peru-machu-picchu",
+      "brief_href": "/compare/jordan-petra/peru-machu-picchu/brief"
+    }
+  ]
 }
