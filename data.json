@@ -1,7 +1,7 @@
 {
   "slug": "petra",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:petra",
     "name": "Petra Region",
@@ -6052,10 +6052,10 @@
           "score": 0.772883
         },
         {
-          "tech_id": "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a",
-          "title": "Multimodal Emotion AI",
-          "summary": "Algorithms integrating facial, voice, body language, and biosignals for emotion interpretation",
-          "score": 0.726864
+          "tech_id": "tech:behavioral-sandbox-simulators-08f1057b-f6c1-4209-9c3d-692fdb5795eb",
+          "title": "Behavioral Sandbox Simulators",
+          "summary": "Virtual environments testing nudges and choice design on population behavior at scale",
+          "score": 0.66158
         }
       ]
     },
@@ -6083,6 +6083,18 @@
           "title": "Spatial Journalism",
           "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
+        },
+        {
+          "tech_id": "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795",
+          "title": "Spatial Computing Headsets",
+          "summary": "Mixed reality headsets blending digital content with real-world environments for immersive storytelling",
+          "score": 0.716759
+        },
+        {
+          "tech_id": "tech:synthetic-media-detection-systems-459e8575-feed-43a8-b910-d192a5734f2d",
+          "title": "Synthetic Media Detection Systems",
+          "summary": "AI systems detecting synthetic media, facing an arms race with generation techniques",
+          "score": 0.655569
         }
       ]
     },
@@ -6116,6 +6128,12 @@
           "title": "Virtual & Telepresence Tourism",
           "summary": "Immersive remote travel via VR, 360° video, and telepresence robots",
           "score": 0.700117
+        },
+        {
+          "tech_id": "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+          "title": "Tourism Risk Intelligence Platforms",
+          "summary": "Geospatial analytics aggregate health, climate, and geopolitical data for travel risk assessment",
+          "score": 0.683595
         }
       ]
     },
@@ -6227,6 +6245,12 @@
           "title": "Autonomous Field Robots",
           "summary": "Robots for precision farming: harvesting, weeding, and crop monitoring",
           "score": 0.701202
+        },
+        {
+          "tech_id": "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9",
+          "title": "AI Supply Chain Orchestration",
+          "summary": "AI systems autonomously coordinating logistics operations across supply chains",
+          "score": 0.64618
         }
       ]
     },
@@ -6400,12 +6424,6 @@
       "metric1": 7,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:automatic-lod-generation-6697e6e7-021d-4008-b9c1-5f9166312083",
-          "title": "Automatic LOD Generation",
-          "summary": "ML-driven mesh simplification for optimized game engine assets",
-          "score": 0.652871
-        },
-        {
           "tech_id": "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905",
           "title": "Volumetric Capture Studios",
           "summary": "3D hologram capture rigs for games and XR, creating navigable actor assets",
@@ -6416,45 +6434,12 @@
           "title": "Neural Radiance Fields (NeRF) Streaming",
           "summary": "Learned volumetric scenes streamed to clients for local rendering of new viewpoints",
           "score": 0.666568
-        }
-      ]
-    },
-    {
-      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-      "relevance": "medium",
-      "discovery_hop": "direct",
-      "org_context": "Pairs acoustic, seismic, and water-level arrays inside wadi channels to detect flash-flood surges and rockfalls in real time.",
-      "status": "active",
-      "posture": "observe",
-      "overlaps": [
-        {
-          "node_id": "pol-reserve-bylaw",
-          "kind": "augments"
-        }
-      ],
-      "last_scanned_at": null,
-      "canonical_title": "Sensor Arrays",
-      "canonical_summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
-      "collection_label": null,
-      "metric1": 5,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d",
-          "title": "Remote Weapons System Disabling",
-          "summary": "Reported UAP capability to remotely disable aircraft avionics, weapons systems, and military electronics during encounte",
-          "score": 0.743649
         },
         {
-          "tech_id": "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983",
-          "title": "Cloaking",
-          "summary": "Reducing detection across optical, radar, infrared, and other electromagnetic sensing modes",
-          "score": 0.741486
-        },
-        {
-          "tech_id": "tech:directed-energy-paralysis-arrays-bd46c872-d905-426a-9fa7-e33611c01103",
-          "title": "Directed-Energy Paralysis Arrays",
-          "summary": "Non-lethal beam systems claimed to temporarily disrupt neuromuscular control in biological targets",
-          "score": 0.698864
+          "tech_id": "tech:real-time-path-tracing-engines-54d76c5d-ad39-488a-88e2-10df1aede158",
+          "title": "Real-Time Path Tracing Engines",
+          "summary": "GPU-accelerated rendering with AI denoisers for photorealistic game visuals",
+          "score": 0.666612
         }
       ]
     },
@@ -6488,6 +6473,12 @@
           "title": "Digital Destination Twins",
           "summary": "Virtual destination replicas simulating tourist flows for optimized visitor management",
           "score": 0.718673
+        },
+        {
+          "tech_id": "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2",
+          "title": "Synthetic Travel Data Generation",
+          "summary": "AI-generated travel data mimicking real patterns while ensuring privacy",
+          "score": 0.704159
         }
       ]
     }
@@ -7321,7 +7312,7 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-26T13:18:46.590Z",
+  "built_at": "2026-12-27T14:18:17.614Z",
   "implications": [
     {
       "id": "imp-20260321-petra-flash-flood-warning",
@@ -7734,7 +7725,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:petra",
-    "checked_at": "2026-12-26T13:18:46.475Z",
+    "checked_at": "2026-12-27T14:18:17.586Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -7923,6 +7914,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Places with limits",
+  "compare_peers": [
+    {
+      "slug": "italy-venice",
+      "name": "City of Venice & Venetian Lagoon",
+      "country": "Italy",
+      "href": "/compare/jordan-petra/italy-venice",
+      "brief_href": "/compare/jordan-petra/italy-venice/brief"
+    },
+    {
+      "slug": "spain-barcelona",
+      "name": "City of Barcelona",
+      "country": "Spain",
+      "href": "/compare/jordan-petra/spain-barcelona",
+      "brief_href": "/compare/jordan-petra/spain-barcelona/brief"
+    },
+    {
+      "slug": "japan-kyoto",
+      "name": "City of Kyoto",
+      "country": "Japan",
+      "href": "/compare/jordan-petra/japan-kyoto",
+      "brief_href": "/compare/jordan-petra/japan-kyoto/brief"
+    },
+    {
+      "slug": "saudi-red-sea",
+      "name": "Red Sea Global: The Red Sea and AMAALA",
+      "country": "Saudi Arabia",
+      "href": "/compare/jordan-petra/saudi-red-sea",
+      "brief_href": "/compare/jordan-petra/saudi-red-sea/brief"
+    },
+    {
+      "slug": "peru-machu-picchu",
+      "name": "Historic Sanctuary of Machu Picchu",
+      "country": "Peru",
+      "href": "/compare/jordan-petra/peru-machu-picchu",
+      "brief_href": "/compare/jordan-petra/peru-machu-picchu/brief"
+    }
+  ],
   "research": {
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
@@ -8066,113 +8095,6 @@
         }
       ]
     },
-    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
-      "level": 7,
-      "explainer": "multimodal-emotion-ai",
-      "explainer_text": {
-        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
-        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
-      },
-      "description": [
-        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
-        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
-        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
-            "title": "Albert Mehrabian"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995",
-          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
-            "title": "TR#321: Affective Computing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998-04",
-          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2861469.htm",
-            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
-            "title": "Multimodal Affect Recognition in Learning Environments"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2009",
-          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
-          "confidence": "high",
-          "source": {
-            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
-            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2019-01",
-          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
-            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
-        },
-        {
-          "year": 2022,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
-        },
-        {
-          "year": 2023,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
-        }
-      ]
-    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -8235,6 +8157,83 @@
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
           }
+        }
+      ]
+    },
+    "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795": {
+      "level": 8,
+      "explainer": "spatial-computing-headsets",
+      "explainer_text": {
+        "headline": "The headset senses the room and draws digital objects into your view of it.",
+        "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
+      },
+      "description": [
+        "Spatial computing headsets merge digital content with physical spaces, transforming entertainment with immersive storytelling and interactive experiences. These devices use advanced sensors and displays to overlay computer-generated imagery onto the user's real-world view, enabling virtual elements to interact realistically with the environment. Unlike VR, they offer a passthrough view of the surroundings, allowing for seamless integration of digital and physical realms.",
+        "This technology addresses the long-standing industry challenge of creating deeply immersive entertainment accessible in homes. It empowers creators to anchor narratives to specific locations, turning any room into a venue for unique experiences like virtual concerts or interactive games that incorporate physical furniture. This shifts the economics of premium content, reducing reliance on dedicated venues and enabling new distribution models.",
+        "Early adoption focuses on premium narratives and live events, with hybrid formats combining traditional and spatial elements. As display and processing technologies advance, photorealism is increasing, blurring the lines between physical and digital. Spatial computing headsets are positioned to become a significant platform for premium, interactive content, potentially rivaling traditional screens as production and distribution mature."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1968",
+          "event": "Ivan Sutherland and students built a head-tracked, partly see-through stereoscopic head-mounted display that overlaid computer graphics on the real room.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "The first fully functional integrated HMD system (display, head tracker, computer) was operational by the end of the 1960s.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-01-21",
+          "event": "Microsoft showed working HoloLens mixed reality headset prototypes in press hands-on demos.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-03-30",
+          "event": "Microsoft began shipping the $3,000 HoloLens Development Edition to developers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.pcworld.com/article/420314/hololens-is-here-microsoft-begins-shipping-hardware-to-developers.html",
+            "title": "HoloLens is here: Microsoft begins shipping hardware to developers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Head-mounted displays (HMDs), which offer more robust, immersive functionality than smart glasses but are too cumbersome and restrictive for casual use on the go, are more commonly worn in controlled workplace environments or for relatively stationary entertainment and gaming.",
+          "verdict": "renamed",
+          "about": {
+            "title": "HMDs, VR Headsets, and Smart Helmets",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-206"
+        },
+        {
+          "year": 2024,
+          "statement": "While early virtual reality headsets offered consumers an escapist diversion, the technology is maturing, and developers are now targeting more pragmatic industries and experiences.",
+          "verdict": null,
+          "about": {
+            "title": "Headsets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-131"
         }
       ]
     },
@@ -8743,6 +8742,80 @@
         }
       ]
     },
+    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
+      "level": 9,
+      "explainer": "hyperspectral-imaging",
+      "explainer_text": {
+        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
+        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
+      },
+      "description": [
+        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
+        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19860002151",
+            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1984-11",
+          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
+            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984-03",
+          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19850011186",
+            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1987",
+          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
+            "title": "Airborne Visible/Infrared Imaging Spectrometer"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989",
+          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.itres.com/?p=10001",
+            "title": "ITRES company history"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
+            "title": "Hyperspectral Imaging Market"
+          }
+        }
+      ]
+    },
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
@@ -9134,6 +9207,103 @@
         }
       ]
     },
+    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
+      "level": 9,
+      "explainer": "volumetric-capture-studios",
+      "explainer_text": {
+        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
+        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
+      },
+      "description": [
+        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
+        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
+        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018",
+          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-10-31",
+          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
+            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
+        },
+        {
+          "year": 2022,
+          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
+        },
+        {
+          "year": 2023,
+          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
+        },
+        {
+          "year": 2024,
+          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
+          "verdict": null,
+          "about": {
+            "title": "The Holographic Live Performance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
+        }
+      ]
+    },
     "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
       "level": 7,
       "explainer": "digital-destination-twins",
@@ -9178,41 +9348,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
-    "tech:ai-based-water-infrastructure-leak-detection-b6b8d99b-3334-4622-a61d-ee5ed6f3118b": {
-      "level": 8,
-      "explainer": "ai-based-water-infrastructure-leak-detection",
-      "explainer_text": {
-        "headline": "Machine learning reads sound, pressure and satellite data to find leaks in water pipes.",
-        "caption": "Utilities can pinpoint leaks in their existing networks and lose less treated water."
-      },
-      "description": [
-        "AI-based systems integrate acoustic sensors, pressure monitoring, and satellite imagery to pinpoint leaks in municipal water networks. Machine learning algorithms analyze network behavior, identifying anomalies indicative of leaks, bursts, or unauthorized connections. Satellite SAR imagery, for instance, detects ground moisture patterns that signal underground leaks.",
-        "Globally, 30-40% of treated water is lost due to leaks, representing a substantial waste of resources and revenue, particularly critical in water-scarce regions. This technology offers a practical solution to mitigate these losses, leveraging existing infrastructure.",
-        "Israeli companies have pioneered these solutions, achieving low domestic water loss rates and exporting their technologies. The market for water leak detection is estimated at $14 billion, aligning with national water technology export strategies and addressing increasing utility pressure to reduce waste driven by climate change."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2002",
-          "event": "A neural-network burst detection approach was tested on time-series flow and pressure sensor data from an experimental site in a real UK water distribution system (Keighley, Yorkshire Water).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pubmed.ncbi.nlm.nih.gov/11936639/",
-            "title": "A neural network approach to burst detection (Water Sci Technol 2002;45(4-5):237-46), PubMed abstract"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2010",
-          "event": "Hagihon (Jerusalem water utility), TaKaDu's first customer, began using TaKaDu's cloud network-analytics platform as its main water-loss tool in 2010.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.takadu.com/news-and-updates/hagihon-and-takadu-renew-contract-for-another-three-years/",
-            "title": "Hagihon and TaKaDu Renew Contract for Another Three Years"
-          }
         }
       ]
     },
@@ -9921,6 +10056,92 @@
         }
       ]
     },
+    "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
+      "level": 9,
+      "explainer": "lidar",
+      "explainer_text": {
+        "headline": "LiDAR times a laser pulse out and back, and turns each echo into a measured point.",
+        "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
+      },
+      "description": [
+        "LiDAR (Light Detection and Ranging) measures the travel time or phase shift of reflected laser light to build real-time, high-resolution three-dimensional maps of objects and terrain. Architectures span spinning mechanical units, MEMS mirrors, optical phased arrays, and coherent FMCW systems that also measure target velocity.",
+        "Used across autonomous vehicles, aerial forestry and topographic mapping, urban digital twins, archaeology, and consumer smartphones, LiDAR has fallen sharply in size and cost through silicon integration. Remaining trade-offs involve weather attenuation, eye-safe power limits, and competition from camera-only vision stacks."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1930",
+          "event": "E. H. Synge proposes probing the upper atmosphere with a powerful searchlight beam and measuring the scattered light, the origin of the lidar idea.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Atmospheric_lidar",
+            "title": "Atmospheric lidar"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1961",
+          "event": "Hughes Aircraft builds Colidar (coherent light detecting and ranging), the first lidar-like laser ranging system, for satellite tracking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Lidar",
+            "title": "Lidar"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1964-10-31",
+          "event": "NASA Goddard laser tracks Explorer 22 on the night of 31 October 1964, the first laser tracking of a satellite, with about 3 m range accuracy.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.nasa.gov/history/how-satellite-laser-ranging-got-its-start-50-years-ago/",
+            "title": "How Satellite Laser Ranging Got Its Start 50 Years Ago"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1971",
+          "event": "Apollo 15 flies a laser altimeter in lunar orbit; it measures slant range to the Moon's surface to +/-2 m during the mission.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://klabs.org/images/lola/apollo/apollo_15_laser_altimeter.htm",
+            "title": "Apollo 15 Laser Altimeter"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1985",
+          "event": "Optech delivers the Larsen-500 airborne scanning bathymetric lidar to the Canadian Hydrographic Service; the service later published the first chart based on lidar bathymetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/when-lasers-took-to-the-air-to-measure-the-earth",
+            "title": "When Lasers Took to the Air to Measure the Earth"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024",
+          "event": "Over 1.6 million automotive lidar units shipped in 2024 by several suppliers, alongside long-established airborne and terrestrial survey lidar from other makers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.edge-ai-vision.com/2025/06/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/",
+            "title": "China Takes the Lead in Automotive LiDAR"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "LIDAR - Light Detection and Ranging reaches widespread global use around 2026",
+          "verdict": null,
+          "about": {
+            "title": "LIDAR - Light Detection and Ranging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-113"
+        }
+      ]
+    },
     "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
       "level": 7,
       "explainer": "machine-learning-weather-forecasting",
@@ -10150,6 +10371,71 @@
         }
       ]
     },
+    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
+      "level": 7,
+      "explainer": "photogrammetry-capture-rigs",
+      "explainer_text": {
+        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
+        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
+      },
+      "description": [
+        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
+        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
+        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1864-08-09",
+          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
+          "confidence": "low",
+          "source": {
+            "url": "https://historyofinformation.com/detail.php?id=3876",
+            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-06",
+          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
+            "title": "Virtualized Reality: Concepts and Early Results"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history: 3D Dome"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-04",
+          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.fxguide.com/?p=185219",
+            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017",
+          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
+            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
+          }
+        }
+      ]
+    },
     "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631": {
       "level": 7,
       "explainer": "autonomous-field-robotics",
@@ -10294,368 +10580,217 @@
         }
       ]
     },
-    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
-    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
-      "level": 7,
-      "explainer": "photogrammetry-capture-rigs",
+    "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2": {
+      "level": 8,
+      "explainer": "synthetic-data",
       "explainer_text": {
-        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
-        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
+        "headline": "A model learns the patterns in real financial data, then generates new records that belong to no customer.",
+        "caption": "Banks can train fraud detection and work with outside developers without exposing customer data."
       },
       "description": [
-        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
-        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
-        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
+        "Synthetic travel data generation employs advanced AI models, such as GANs and diffusion models, to create artificial datasets that replicate the statistical properties of real traveler information. This approach addresses the inherent privacy risks associated with sensitive travel data, such as booking patterns and location histories, by generating data that mirrors authentic distributions and correlations without containing any personally identifiable information.",
+        "This technology offers significant advantages for the travel industry by enabling secure data sharing for analytics and machine learning. Airlines, hotels, and travel platforms can collaborate and innovate without the privacy breaches or regulatory violations associated with using actual customer data. It facilitates more robust demand forecasting, collaborative research, and the development of new systems like recommendation engines and fraud detection, all while adhering to privacy regulations like GDPR and CCPA.",
+        "Early adoption by major booking platforms and hospitality groups demonstrates its practical value, with reported statistical fidelity rates over 90% and provable privacy guarantees. As data privacy concerns grow and regulations tighten, synthetic data generation is becoming essential for data-driven innovation and maintaining customer trust within the tourism sector."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1864-08-09",
-          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
-          "confidence": "low",
+          "level": 1,
+          "reached_on": "1985-09",
+          "event": "Liew, Choi and Liew described data distortion methods that replace confidential records with data generated from the observed frequency/probability distribution, and reported that the generated data keep accurate statistics while protecting individual privacy.",
+          "confidence": "medium",
           "source": {
-            "url": "https://historyofinformation.com/detail.php?id=3876",
-            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
+            "url": "https://ideas.repec.org/a/bla/jamest/v36y1985i5p322-329.html",
+            "title": "Inference control mechanism for statistical database: Frequency-imposed data distortions"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1993",
+          "event": "Donald Rubin proposed fully synthetic data for privacy-preserving release of Census long-form responses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+            "title": "Synthetic data"
           }
         },
         {
           "level": 3,
-          "reached_on": "1995-06",
-          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
-            "title": "Virtualized Reality: Concepts and Early Results"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history: 3D Dome"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-04",
-          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
+          "reached_on": "1997-11-26",
+          "event": "Federal Reserve Board built experimental simulated versions of the 1995 Survey of Consumer Finances by multiple imputation, to test Rubin's idea of releasing only simulated data.",
           "confidence": "low",
           "source": {
-            "url": "https://www.fxguide.com/?p=185219",
-            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017",
-          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
-            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
-          }
-        }
-      ]
-    },
-    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
-      "level": 9,
-      "explainer": "hyperspectral-imaging",
-      "explainer_text": {
-        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
-        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
-      },
-      "description": [
-        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
-        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19860002151",
-            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+            "url": "https://www.federalreserve.gov/Pubs/OSS/oss2/papers/expers95.pdf",
+            "title": "Multiple Imputation and Disclosure Protection: The Case of the 1995 Survey of Consumer Finances"
           }
         },
         {
           "level": 4,
-          "reached_on": "1984-11",
-          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "reached_on": "2009",
+          "event": "IAB generated partially synthetic datasets for the German IAB Establishment Panel, with a full synthesis process, disclosure risk evaluation and data utility results: the first implementation outside the US.",
           "confidence": "medium",
           "source": {
-            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
-            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1984-03",
-          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19850011186",
-            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1987",
-          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
-            "title": "Airborne Visible/Infrared Imaging Spectrometer"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1989",
-          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.itres.com/?p=10001",
-            "title": "ITRES company history"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
-            "title": "Hyperspectral Imaging Market"
-          }
-        }
-      ]
-    },
-    "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
-      "level": 9,
-      "explainer": "lidar",
-      "explainer_text": {
-        "headline": "LiDAR times a laser pulse out and back, and turns each echo into a measured point.",
-        "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
-      },
-      "description": [
-        "LiDAR (Light Detection and Ranging) measures the travel time or phase shift of reflected laser light to build real-time, high-resolution three-dimensional maps of objects and terrain. Architectures span spinning mechanical units, MEMS mirrors, optical phased arrays, and coherent FMCW systems that also measure target velocity.",
-        "Used across autonomous vehicles, aerial forestry and topographic mapping, urban digital twins, archaeology, and consumer smartphones, LiDAR has fallen sharply in size and cost through silicon integration. Remaining trade-offs involve weather attenuation, eye-safe power limits, and competition from camera-only vision stacks."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1930",
-          "event": "E. H. Synge proposes probing the upper atmosphere with a powerful searchlight beam and measuring the scattered light, the origin of the lidar idea.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Atmospheric_lidar",
-            "title": "Atmospheric lidar"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1961",
-          "event": "Hughes Aircraft builds Colidar (coherent light detecting and ranging), the first lidar-like laser ranging system, for satellite tracking.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Lidar",
-            "title": "Lidar"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1964-10-31",
-          "event": "NASA Goddard laser tracks Explorer 22 on the night of 31 October 1964, the first laser tracking of a satellite, with about 3 m range accuracy.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.nasa.gov/history/how-satellite-laser-ranging-got-its-start-50-years-ago/",
-            "title": "How Satellite Laser Ranging Got Its Start 50 Years Ago"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1971",
-          "event": "Apollo 15 flies a laser altimeter in lunar orbit; it measures slant range to the Moon's surface to +/-2 m during the mission.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://klabs.org/images/lola/apollo/apollo_15_laser_altimeter.htm",
-            "title": "Apollo 15 Laser Altimeter"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1985",
-          "event": "Optech delivers the Larsen-500 airborne scanning bathymetric lidar to the Canadian Hydrographic Service; the service later published the first chart based on lidar bathymetry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/when-lasers-took-to-the-air-to-measure-the-earth",
-            "title": "When Lasers Took to the Air to Measure the Earth"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024",
-          "event": "Over 1.6 million automotive lidar units shipped in 2024 by several suppliers, alongside long-established airborne and terrestrial survey lidar from other makers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.edge-ai-vision.com/2025/06/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/",
-            "title": "China Takes the Lead in Automotive LiDAR"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "LIDAR - Light Detection and Ranging reaches widespread global use around 2026",
-          "verdict": null,
-          "about": {
-            "title": "LIDAR - Light Detection and Ranging",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-113"
-        }
-      ]
-    },
-    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
-      "level": 9,
-      "explainer": "volumetric-capture-studios",
-      "explainer_text": {
-        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
-        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
-      },
-      "description": [
-        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
-        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
-        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history"
+            "url": "https://iab.de/en/publications/publication/?id=244791",
+            "title": "Synthetic datasets for the German IAB Establishment Panel"
           }
         },
         {
           "level": 7,
           "reached_on": "2010",
-          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
+          "event": "US Census Bureau released SIPP Synthetic Beta v5.0 as a public-use synthetic file, accessed by researchers outside secure Census facilities.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
+            "url": "https://www.census.gov/programs-surveys/sipp/guidance/sipp-synthetic-beta-data-product.html",
+            "title": "SIPP Synthetic Beta Data Product"
           }
         },
         {
           "level": 8,
-          "reached_on": "2018",
-          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
-          "confidence": "medium",
+          "reached_on": "2022-01",
+          "event": "MOSTLY AI, founded 2017, sold its synthetic data platform to customers including the City of Vienna, Telefonica and Erste Group.",
+          "confidence": "low",
           "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019-10-31",
-          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
-            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
+            "url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-mostly-ai.html",
+            "title": "Citi Ventures invests in MOSTLY AI"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2021,
-          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
+          "year": 2015,
+          "statement": "In the wake of privacy scandals, researchers are starting to experiment with synthetic data sets to perform meaningful analyses.",
           "verdict": "persisted",
           "about": {
-            "title": "Volumetric Video",
+            "title": "Synthetic Data Sets",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-055"
+        },
+        {
+          "year": 2016,
+          "statement": "Synthetic Data Sets",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-062"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data Sets",
+          "verdict": "faded",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-168"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Data",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-015"
+        },
+        {
+          "year": 2021,
+          "statement": "By 2025, synthetic data will reduce personal customer data collection, avoiding 70% of privacy violation sanctions.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data and privacy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-strategic-predictions-2021-003"
         },
         {
           "year": 2022,
-          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
-          "verdict": "persisted",
+          "statement": "Some companies are starting to create and sell synthetic data to avoid these problems",
+          "verdict": null,
           "about": {
-            "title": "Volumetric Video",
+            "title": "Synthetic Data",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-009"
         },
         {
           "year": 2023,
-          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
-          "verdict": "faded",
+          "statement": "Artificially generated (or synthetic) data can convincingly represent patient data sets for use in research, training, or other applications.",
+          "verdict": "persisted",
           "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
+            "title": "Synthetic Health Data",
+            "relation": "broader"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-139"
         },
         {
           "year": 2024,
-          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
+          "statement": "Synthetic health data is artificially generated health data that mimics real data properties without privacy risks.",
           "verdict": null,
           "about": {
-            "title": "The Holographic Live Performance",
-            "relation": "narrower"
+            "title": "Synthetic Health Data",
+            "relation": "broader"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-572"
+        },
+        {
+          "year": 2025,
+          "statement": "Those with access to fresh information—real-time user interactions, proprietary business data, breaking research— have the advantage.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data for AI training",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2026-007"
+        },
+        {
+          "year": 2025,
+          "statement": "Synthetic health data offers a privacy-preserving alternative to real-world patient data, enabling AI model training, clinical research, and health care innovations without compromising confidentiality.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
+        }
+      ]
+    },
+    "tech:ai-based-water-infrastructure-leak-detection-b6b8d99b-3334-4622-a61d-ee5ed6f3118b": {
+      "level": 8,
+      "explainer": "ai-based-water-infrastructure-leak-detection",
+      "explainer_text": {
+        "headline": "Machine learning reads sound, pressure and satellite data to find leaks in water pipes.",
+        "caption": "Utilities can pinpoint leaks in their existing networks and lose less treated water."
+      },
+      "description": [
+        "AI-based systems integrate acoustic sensors, pressure monitoring, and satellite imagery to pinpoint leaks in municipal water networks. Machine learning algorithms analyze network behavior, identifying anomalies indicative of leaks, bursts, or unauthorized connections. Satellite SAR imagery, for instance, detects ground moisture patterns that signal underground leaks.",
+        "Globally, 30-40% of treated water is lost due to leaks, representing a substantial waste of resources and revenue, particularly critical in water-scarce regions. This technology offers a practical solution to mitigate these losses, leveraging existing infrastructure.",
+        "Israeli companies have pioneered these solutions, achieving low domestic water loss rates and exporting their technologies. The market for water leak detection is estimated at $14 billion, aligning with national water technology export strategies and addressing increasing utility pressure to reduce waste driven by climate change."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2002",
+          "event": "A neural-network burst detection approach was tested on time-series flow and pressure sensor data from an experimental site in a real UK water distribution system (Keighley, Yorkshire Water).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11936639/",
+            "title": "A neural network approach to burst detection (Water Sci Technol 2002;45(4-5):237-46), PubMed abstract"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2010",
+          "event": "Hagihon (Jerusalem water utility), TaKaDu's first customer, began using TaKaDu's cloud network-analytics platform as its main water-loss tool in 2010.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.takadu.com/news-and-updates/hagihon-and-takadu-renew-contract-for-another-three-years/",
+            "title": "Hagihon and TaKaDu Renew Contract for Another Three Years"
+          }
         }
       ]
     }
-  },
-  "compare_family": "Places with limits",
-  "compare_peers": [
-    {
-      "slug": "italy-venice",
-      "name": "City of Venice & Venetian Lagoon",
-      "country": "Italy",
-      "href": "/compare/jordan-petra/italy-venice",
-      "brief_href": "/compare/jordan-petra/italy-venice/brief"
-    },
-    {
-      "slug": "spain-barcelona",
-      "name": "City of Barcelona",
-      "country": "Spain",
-      "href": "/compare/jordan-petra/spain-barcelona",
-      "brief_href": "/compare/jordan-petra/spain-barcelona/brief"
-    },
-    {
-      "slug": "japan-kyoto",
-      "name": "City of Kyoto",
-      "country": "Japan",
-      "href": "/compare/jordan-petra/japan-kyoto",
-      "brief_href": "/compare/jordan-petra/japan-kyoto/brief"
-    },
-    {
-      "slug": "saudi-red-sea",
-      "name": "Red Sea Global: The Red Sea and AMAALA",
-      "country": "Saudi Arabia",
-      "href": "/compare/jordan-petra/saudi-red-sea",
-      "brief_href": "/compare/jordan-petra/saudi-red-sea/brief"
-    },
-    {
-      "slug": "peru-machu-picchu",
-      "name": "Historic Sanctuary of Machu Picchu",
-      "country": "Peru",
-      "href": "/compare/jordan-petra/peru-machu-picchu",
-      "brief_href": "/compare/jordan-petra/peru-machu-picchu/brief"
-    }
-  ]
+  }
 }
