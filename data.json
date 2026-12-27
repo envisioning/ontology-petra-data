@@ -10362,6 +10362,80 @@
         }
       ]
     },
+    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
+      "level": 9,
+      "explainer": "hyperspectral-imaging",
+      "explainer_text": {
+        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
+        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
+      },
+      "description": [
+        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
+        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19860002151",
+            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1984-11",
+          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
+            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984-03",
+          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19850011186",
+            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1987",
+          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
+            "title": "Airborne Visible/Infrared Imaging Spectrometer"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989",
+          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.itres.com/?p=10001",
+            "title": "ITRES company history"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
+            "title": "Hyperspectral Imaging Market"
+          }
+        }
+      ]
+    },
     "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
       "level": 9,
       "explainer": "lidar",
@@ -10445,80 +10519,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-113"
-        }
-      ]
-    },
-    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
-      "level": 9,
-      "explainer": "hyperspectral-imaging",
-      "explainer_text": {
-        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
-        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
-      },
-      "description": [
-        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
-        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19860002151",
-            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1984-11",
-          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
-            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1984-03",
-          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19850011186",
-            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1987",
-          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
-            "title": "Airborne Visible/Infrared Imaging Spectrometer"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1989",
-          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.itres.com/?p=10001",
-            "title": "ITRES company history"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
-            "title": "Hyperspectral Imaging Market"
-          }
         }
       ]
     },
