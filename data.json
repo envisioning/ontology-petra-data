@@ -7202,7 +7202,7 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-30T23:08:37.710Z",
+  "built_at": "2026-12-31T09:56:14.783Z",
   "implications": [
     {
       "id": "imp-20260321-petra-flash-flood-warning",
@@ -7214,7 +7214,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Recurring spring flash-flood alerts keep real-time hydrological monitoring and rapid Siq evacuation protocols essential for visitor safety.",
-      "belief_delta": "Previously treated Petra's flood warning system as a settled post-2018 fix; March 2026 alerts confirm flash-flood hazard remains an active seasonal operating constraint.",
+      "belief_delta": "Flood warnings in March 2026 show that flash floods still limit when the site can open.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7229,7 +7229,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Embedding accessibility building codes into PDTRA's engineering staff expands Petra's addressable visitor base alongside electric park shuttles.",
-      "belief_delta": "Previously assumed accessibility upgrades were limited to ad-hoc golf carts inside the Siq; training PDTRA engineers embeds universal access into regional urban design.",
+      "belief_delta": "Training PDTRA engineers embeds universal access into regional urban design.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -7245,7 +7245,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Local fee waivers and debt settlements keep distressed hotels and shops afloat while further compressing PDTRA's own municipal revenue.",
-      "belief_delta": "Previously assumed crisis relief flowed solely from Cabinet transfers; PDTRA's own fee exemptions show the authority absorbing direct local revenue hits to preserve business continuity.",
+      "belief_delta": "PDTRA's own fee exemptions show the authority absorbing direct local revenue hits to preserve business continuity.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7260,7 +7260,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Approving a new administrative bylaw restructures PDTRA's internal directorates to tighten accountability across reserve protection and municipal services.",
-      "belief_delta": "Previously treated PDTRA's internal organisation bylaw as static; Cabinet approval of a 2026 administrative overhaul actively reshapes how reserve and municipal units coordinate.",
+      "belief_delta": "Cabinet approval of a 2026 administrative overhaul actively reshapes how reserve and municipal units coordinate.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7276,7 +7276,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 17.8% drop in high-paying foreign visitors through September leaves Petra's ticket income far below pre-crisis levels even when domestic visits cushion headline headcounts.",
-      "belief_delta": "Previously assumed headline visitor stability meant revenue recovery; splitting out foreign arrivals (-17.8%) exposes why PDTRA and hotels face acute cash-flow stress.",
+      "belief_delta": "Foreign arrivals fell 17.8% in the first nine months, which weighs on ticket income and hotels.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7291,7 +7291,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Swearing in a refreshed Board of Commissioners—including a dedicated Reserve Management Commissioner—resets executive leadership ahead of 2027 debt, buffer-zone, and UNESCO milestones.",
-      "belief_delta": "Previously tracked PDTRA's stalled policies under an unchanged executive roster; appointing three new commissioners creates a fresh decision window for 2027 implementation.",
+      "belief_delta": "Appointing three new commissioners creates a fresh decision window for 2027 implementation.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7307,7 +7307,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Deploying 16 electric visitor buses and linking the Golden Triangle cuts emissions around the reserve while creating a regional transit spine that encourages multi-night southern Jordan stays.",
-      "belief_delta": "Previously assumed zero-emission transport in Petra was limited to small club cars inside the Siq; tendering 16 electric buses scales clean mobility across the Golden Triangle.",
+      "belief_delta": "Tendering 16 electric buses scales clean mobility across the Golden Triangle.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -7324,7 +7324,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A resort at Rajef could make visits longer, which the master plan asks for. It first needs environmental and heritage studies.",
-      "belief_delta": "Previously assumed private hospitality investment in Petra was frozen by the 2026 hotel closures; Thabat's $60M Rajef resort agreement signals long-horizon investor appetite contingent on EIA clearance.",
+      "belief_delta": "Thabat's $60M Rajef resort agreement signals long-horizon investor appetite contingent on EIA clearance.",
       "time_horizon": "3-5y",
       "confidence": "medium",
       "status": "accepted"
@@ -7338,7 +7338,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "The authority owes several times its yearly income from 2024, so the new terms decide what is left for projects.",
-      "belief_delta": "Previously assumed PDTRA's multi-year capital master plan could be self-funded from ticket receipts; rescheduling 46M JOD in debt makes creditor terms the binding constraint on new projects.",
+      "belief_delta": "Rescheduling 46M JOD in debt makes creditor terms the binding constraint on new projects.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -7354,7 +7354,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "PDTRA can now work with inbound tour operators to expand Petra's tourism offerings and market them internationally after Ryanair's Jordan exit.",
-      "belief_delta": "Previously assumed Petra relied primarily on national Jordan Tourism Board campaigns; a direct pact between PDTRA and JITOA brings private inbound operators into marketing and product development.",
+      "belief_delta": "A direct pact between PDTRA and JITOA brings private inbound operators into marketing and product development.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7369,7 +7369,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Official guests now pay, so the authority loses less ticket income.",
-      "belief_delta": "Previously assumed complimentary entry for official delegations was a minor, untouchable protocol perk; PM Hassan's directive closes a direct ticket-revenue leak during PDTRA's cash crunch.",
+      "belief_delta": "PM Hassan's directive closes a direct ticket-revenue leak during PDTRA's cash crunch.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -7491,7 +7491,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Fewer cheap flights from Europe make longer stays more important than more visitors.",
-      "belief_delta": "Previously assumed European budget-carrier connectivity would rebound automatically once EASA lifted its advisory; Ryanair's full Jordan exit forces Petra to pivot from volume to longer multi-night stays.",
+      "belief_delta": "Ryanair's full Jordan exit forces Petra to pivot from volume to longer multi-night stays.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -7615,7 +7615,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:petra",
-    "checked_at": "2026-12-30T23:08:37.627Z",
+    "checked_at": "2026-12-31T09:56:14.707Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -7866,6 +7866,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -7952,6 +7954,8 @@
         "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Arrays of cameras capture people and places from many angles, and software combines the views into volumetric video, a moving three-dimensional recording. Spatial audio places each sound in its direction within that space. In a headset, viewers can turn, step closer and walk around what was recorded.",
         "The format is meant to make a distant event, such as a humanitarian crisis or an environmental disaster, feel present rather than framed on a flat screen. The recordings can also serve as three-dimensional archives of places and events."
       ],
@@ -8026,6 +8030,8 @@
         "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "A spatial computing headset senses the room and shows it to the wearer through passthrough, a view of the physical surroundings. It draws computer-generated objects over that view. These virtual elements can stay anchored to real spots and respond to the space around them.",
         "The headsets serve immersive stories, games and virtual concerts that turn an ordinary room into the venue. Unlike virtual reality, which replaces the surroundings, they let a story use the furniture and space that are already there."
       ],
@@ -8122,6 +8128,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -8188,6 +8196,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -8264,6 +8274,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -8330,6 +8342,8 @@
         "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
         "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
       ],
@@ -8364,38 +8378,20 @@
         "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
         "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
           }
         },
         {
@@ -8450,6 +8446,8 @@
         "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A hyperspectral sensor splits light from a scene into narrow wavelength bands, from visible to shortwave infrared, and builds a spectrum for each pixel. Every material absorbs and reflects light in its own way. Software reads these signatures to classify minerals, plant stress, plastics, gases or biological tissue.",
         "The method identifies what things are made of without physical samples, using detail that a three-band color camera averages away. Because every pixel carries a full spectrum, the data volume is large, and the readings need careful calibration."
       ],
@@ -8534,6 +8532,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -8830,6 +8831,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -8906,6 +8909,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -8952,6 +8958,8 @@
         "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
         "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
       ],
@@ -9018,6 +9026,8 @@
         "caption": "Utilities can pinpoint leaks in their existing networks and lose less treated water."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 24% of large US drinking water utilities.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Acoustic sensors fixed to pipes record sound, and a trained model separates the noise of a leak from other noise. Other methods analyze readings from sensors across the network, or search satellite radar images for moisture from leaking pipes. The software flags suspect places, and crews check them on the ground.",
         "Utilities use it to find leaks that never reach the surface, so they can repair them and lose less treated water. Pipe size, material and surrounding soil change the signals, so a method does not perform equally well everywhere."
       ],
@@ -9072,6 +9082,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -9193,6 +9205,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -9205,6 +9219,8 @@
         "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Capture teams scan a site or object with high-resolution 3D scanners or LiDAR, which measures distance with laser pulses. Photogrammetry adds shape and texture from overlapping photographs, and software builds these into an immersive model. Spectral imaging can reveal details the eye misses, while repeated captures document change over time.",
         "The models preserve a record that survives if the original is damaged or destroyed by conflict, extreme weather or development. They also let people study or tour fragile and inaccessible places from far away, as a complement to physical conservation."
       ],
@@ -9279,6 +9295,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -9333,6 +9351,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -9519,6 +9539,8 @@
         "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
       },
       "description": [
+        "It is fully proven, and it is the standard choice in the United States.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A LiDAR unit emits laser light, often steered by a scanner, and a detector catches what surfaces reflect back. The travel time or phase shift of each return gives the distance to one point. Millions of such measurements form a point cloud. A positioning receiver can record where they were taken.",
         "LiDAR maps terrain, forests, cities and infrastructure, and helps vehicles and robots locate obstacles by measuring depth directly. Its limits come from light itself: hidden surfaces return no points, fog and snow weaken the beam, and eye safety caps laser power."
       ],
@@ -9625,6 +9647,8 @@
         "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction.",
         "A machine learning forecaster is trained on historical weather records, satellite imagery, radar data and atmospheric measurements. From these it learns how weather patterns tend to develop. To make a forecast, the trained model takes in observations from sources such as satellites and weather stations and predicts the conditions that follow.",
         "The models are for producing forecasts much faster and with less computing than numerical weather prediction, for uses such as disaster preparedness, farming and renewable power. Their limit comes from learning by example: rare extreme events leave little data to learn from, so they are harder to predict."
       ],
@@ -9711,6 +9735,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -9775,6 +9801,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -9853,6 +9881,128 @@
         }
       ]
     },
+    "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978": {
+      "level": 7,
+      "explainer": "fiber-optic-ground-and-slope-monitoring",
+      "explainer_text": {
+        "headline": "A fiber-optic cable senses the ground along its whole length, not only at separate points.",
+        "caption": "Strain or temperature changes alter the light scattered back, so movement between point sensors can be detected as it happens."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "An instrument sends light into the fiber and analyzes the small share that scatters back from imperfections in the glass. Strain, temperature and vibration change this backscatter, known as Rayleigh or Brillouin scattering. The changes show what is happening at positions along the whole cable.",
+        "Engineers use it to watch for landslides, rockfall and ground movement as they happen, including in the gaps that separate point sensors leave. The cable must be firmly coupled to the ground, since movement that does not reach the fiber goes unrecorded."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1988-06-24",
+          "event": "NTT patent (priority 1988-06-24, filed 1989-06-21) describing Brillouin-amplification measurement of the distribution of fibre properties along its length, including stress and temperature. It describes the application and does not report an experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4997277",
+            "title": "US4997277A - Optical fiber evaluation method and system"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1988-08-17",
+          "event": "Nippon Steel filed a patent (JPH0252222A) for a landslide sensor: an optical fibre in a buried casing tube, read by backscattered light (OTDR) to give the strain distribution along the cable. It reports no experiment.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/JPH0252222A/ja",
+            "title": "JPH0252222A - Landslide sensor using optical fiber and its disposing method"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-01",
+          "event": "NTT Transmission Systems Laboratories reported the first measurement of strain distribution along field-installed optical fibres using Brillouin optical-fibre time-domain analysis (BOTDA).",
+          "confidence": "low",
+          "source": {
+            "url": "https://opg.optica.org/abstract.cfm?URI=OFC-1990-PD15",
+            "title": "First measurement of strain distribution along field-installed optical fibers using Brillouin spectroscopy"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1999",
+          "event": "NTT's Hiroshi Naruse reported collapsing a life-sized river levee model while a distributed fibre-optic strain sensor measured strain in its slope face.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1117/12.2302056",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-01",
+          "event": "BOTDA cable buried 15-20 cm deep on a full-scale slope at Bahcecik, Turkey, monitored January to June 2016; maximum cumulative displacement 0.28 m against 0.25 m from surface topography.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567748/",
+            "title": "Bahcecik slope BOTDA monitoring (PMC12567748)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-06",
+          "event": "Brillouin distributed strain fibre installed along the sidewalls of a railway tunnel on the active Varco d'Izzo earthflow (reference profile 9 June 2016); monitoring campaign continued to at least May 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8587103/",
+            "title": "Long-Term Monitoring of a Tunnel in a Landslide Prone Area by Brillouin-Based Distributed Optical Fiber Sensors"
+          }
+        }
+      ]
+    },
+    "tech:real-time-tailings-dam-monitoring-e29517dc-34ee-4c3b-910b-7a67db17ae6b": {
+      "level": 7,
+      "explainer": "real-time-tailings-dam-monitoring",
+      "explainer_text": {
+        "headline": "Sensors in and around a tailings dam watch it continuously, not only when someone inspects it.",
+        "caption": "Warning signs can be identified days or weeks ahead, which leaves time for corrective action."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "Instruments inside the dam include piezometers, which measure water pressure, and inclinometers, which register ground tilting. Automated survey stations and satellite radar track movement of the surface. A central platform compares these readings with models of the ground and uses machine learning to find patterns that signal instability.",
+        "The system raises an alert when readings pass set thresholds, so engineers can act on warning signs that periodic inspections could miss. Its difficulty lies in telling a real trend toward failure apart from normal variation in the readings."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1996",
+          "event": "ICOLD Bulletin 104 described how to instrument and monitor tailings dams, including phreatic surface measurement and the need for automation to give continuous seepage records.",
+          "confidence": "high",
+          "source": {
+            "url": "https://damsafety.org/content/monitoring-tailings-dams-review-and-recommendations",
+            "title": "Monitoring of Tailings Dams - Review and Recommendations"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2007",
+          "event": "West Virginia University built a prototype automatic wireless system at the Rocklick coal slurry impoundment that collected piezometric water levels, weather and water chemistry data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://researchrepository.wvu.edu/etd/1791/",
+            "title": "Electronic instrumentation of coal slurry impoundments for real-time data collection to support automated monitoring"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016",
+          "event": "A wireless low-power real-time system (LS-G6) was installed at the Aguas Teñidas mine tailings dam in Spain, collecting data from 8 piezometers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://papers.acg.uwa.edu.au/p/1604_47_Abanco/",
+            "title": "Abancó et al., wireless low-power real-time monitoring of tailings dam (APSSIM 2016)"
+          }
+        }
+      ]
+    },
     "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2": {
       "level": 8,
       "explainer": "synthetic-data",
@@ -9861,6 +10011,8 @@
         "caption": "Banks can train fraud detection and work with outside developers without exposing customer data."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction.",
         "A generative model learns the distributions and correlations in a real dataset, then samples new records that follow them. In a generative adversarial network, one network produces samples while a second judges how real they look. Diffusion models and variational autoencoders are other options. Physics-based simulators instead model a real process and record what its sensors would see.",
         "Teams use the output to train and test software when real data is scarce, sensitive or lacks rare events such as equipment failures. It is not automatically anonymous: a model can leak details of its training records, and stronger guarantees need methods such as differential privacy."
       ],
@@ -10028,124 +10180,42 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
         }
       ]
-    },
-    "tech:real-time-tailings-dam-monitoring-e29517dc-34ee-4c3b-910b-7a67db17ae6b": {
-      "level": 7,
-      "explainer": "real-time-tailings-dam-monitoring",
-      "explainer_text": {
-        "headline": "Sensors in and around a tailings dam watch it continuously, not only when someone inspects it.",
-        "caption": "Warning signs can be identified days or weeks ahead, which leaves time for corrective action."
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
       },
-      "description": [
-        "Instruments inside the dam include piezometers, which measure water pressure, and inclinometers, which register ground tilting. Automated survey stations and satellite radar track movement of the surface. A central platform compares these readings with models of the ground and uses machine learning to find patterns that signal instability.",
-        "The system raises an alert when readings pass set thresholds, so engineers can act on warning signs that periodic inspections could miss. Its difficulty lies in telling a real trend toward failure apart from normal variation in the readings."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1996",
-          "event": "ICOLD Bulletin 104 described how to instrument and monitor tailings dams, including phreatic surface measurement and the need for automation to give continuous seepage records.",
-          "confidence": "high",
-          "source": {
-            "url": "https://damsafety.org/content/monitoring-tailings-dams-review-and-recommendations",
-            "title": "Monitoring of Tailings Dams - Review and Recommendations"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2007",
-          "event": "West Virginia University built a prototype automatic wireless system at the Rocklick coal slurry impoundment that collected piezometric water levels, weather and water chemistry data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://researchrepository.wvu.edu/etd/1791/",
-            "title": "Electronic instrumentation of coal slurry impoundments for real-time data collection to support automated monitoring"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016",
-          "event": "A wireless low-power real-time system (LS-G6) was installed at the Aguas Teñidas mine tailings dam in Spain, collecting data from 8 piezometers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://papers.acg.uwa.edu.au/p/1604_47_Abanco/",
-            "title": "Abancó et al., wireless low-power real-time monitoring of tailings dam (APSSIM 2016)"
-          }
-        }
-      ]
-    },
-    "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978": {
-      "level": 7,
-      "explainer": "fiber-optic-ground-and-slope-monitoring",
-      "explainer_text": {
-        "headline": "A fiber-optic cable senses the ground along its whole length, not only at separate points.",
-        "caption": "Strain or temperature changes alter the light scattered back, so movement between point sensors can be detected as it happens."
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
       },
-      "description": [
-        "An instrument sends light into the fiber and analyzes the small share that scatters back from imperfections in the glass. Strain, temperature and vibration change this backscatter, known as Rayleigh or Brillouin scattering. The changes show what is happening at positions along the whole cable.",
-        "Engineers use it to watch for landslides, rockfall and ground movement as they happen, including in the gaps that separate point sensors leave. The cable must be firmly coupled to the ground, since movement that does not reach the fiber goes unrecorded."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1988-06-24",
-          "event": "NTT patent (priority 1988-06-24, filed 1989-06-21) describing Brillouin-amplification measurement of the distribution of fibre properties along its length, including stress and temperature. It describes the application and does not report an experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4997277",
-            "title": "US4997277A - Optical fiber evaluation method and system"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1988-08-17",
-          "event": "Nippon Steel filed a patent (JPH0252222A) for a landslide sensor: an optical fibre in a buried casing tube, read by backscattered light (OTDR) to give the strain distribution along the cable. It reports no experiment.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/JPH0252222A/ja",
-            "title": "JPH0252222A - Landslide sensor using optical fiber and its disposing method"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-01",
-          "event": "NTT Transmission Systems Laboratories reported the first measurement of strain distribution along field-installed optical fibres using Brillouin optical-fibre time-domain analysis (BOTDA).",
-          "confidence": "low",
-          "source": {
-            "url": "https://opg.optica.org/abstract.cfm?URI=OFC-1990-PD15",
-            "title": "First measurement of strain distribution along field-installed optical fibers using Brillouin spectroscopy"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1999",
-          "event": "NTT's Hiroshi Naruse reported collapsing a life-sized river levee model while a distributed fibre-optic strain sensor measured strain in its slope face.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1117/12.2302056",
-            "title": null
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-01",
-          "event": "BOTDA cable buried 15-20 cm deep on a full-scale slope at Bahcecik, Turkey, monitored January to June 2016; maximum cumulative displacement 0.28 m against 0.25 m from surface topography.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567748/",
-            "title": "Bahcecik slope BOTDA monitoring (PMC12567748)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-06",
-          "event": "Brillouin distributed strain fibre installed along the sidewalls of a railway tunnel on the active Varco d'Izzo earthflow (reference profile 9 June 2016); monitoring campaign continued to at least May 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8587103/",
-            "title": "Long-Term Monitoring of a Tunnel in a Landslide Prone Area by Brillouin-Based Distributed Optical Fiber Sensors"
-          }
-        }
-      ]
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
